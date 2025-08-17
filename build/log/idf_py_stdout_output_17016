@@ -1,0 +1,697 @@
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x17 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:7176
+load:0x40078000,len:15564
+ho 0 tail 12 room 4
+load:0x40080400,len:4
+load:0x40080404,len:3904
+entry 0x40080640
+[0;32mI (31) boot: ESP-IDF v5.3.1-dirty 2nd stage bootloader[0m
+[0;32mI (31) boot: compile time Aug 16 2025 19:49:41[0m
+[0;32mI (31) boot: Multicore bootloader[0m
+[0;32mI (36) boot: chip revision: v3.1[0m
+[0;32mI (40) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (44) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (49) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (53) boot: Enabling RNG early entropy source...[0m
+[0;32mI (59) boot: Partition Table:[0m
+[0;32mI (62) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (70) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (77) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (85) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (92) boot: End of partition table[0m
+[0;32mI (96) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=25014h (151572) map[0m
+[0;32mI (157) esp_image: segment 1: paddr=0003503c vaddr=3ffb0000 size=03f38h ( 16184) load[0m
+[0;32mI (163) esp_image: segment 2: paddr=00038f7c vaddr=40080000 size=0709ch ( 28828) load[0m
+[0;32mI (175) esp_image: segment 3: paddr=00040020 vaddr=400d0020 size=9c63ch (640572) map[0m
+[0;32mI (394) esp_image: segment 4: paddr=000dc664 vaddr=4008709c size=103f4h ( 66548) load[0m
+[0;32mI (432) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (432) boot: Disabling RNG early entropy source...[0m
+[0;32mI (444) cpu_start: Multicore app[0m
+[0;32mI (453) cpu_start: Pro cpu start user code[0m
+[0;32mI (453) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (453) app_init: Application information:[0m
+[0;32mI (456) app_init: Project name:     my_dht_project[0m
+[0;32mI (461) app_init: App version:      1[0m
+[0;32mI (466) app_init: Compile time:     Aug 16 2025 21:23:39[0m
+[0;32mI (472) app_init: ELF file SHA256:  de0a02c78...[0m
+[0;32mI (477) app_init: ESP-IDF:          v5.3.1-dirty[0m
+[0;32mI (482) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (487) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (492) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (497) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (504) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (510) heap_init: At 3FFB8750 len 000278B0 (158 KiB): DRAM[0m
+[0;32mI (516) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (523) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (529) heap_init: At 40097490 len 00008B70 (34 KiB): IRAM[0m
+[0;32mI (537) spi_flash: detected chip: generic[0m
+[0;32mI (540) spi_flash: flash io: dio[0m
+[0;33mW (544) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (558) main_task: Started on CPU0[0m
+[0;32mI (568) main_task: Calling app_main()[0m
+[0;32mI (598) wifi:wifi driver task: 3ffc0680, prio:23, stack:6656, core=0[0m
+[0;32mI (608) wifi:wifi firmware version: ccaebfa[0m
+[0;32mI (608) wifi:wifi certification version: v7.0[0m
+[0;32mI (608) wifi:config NVS flash: enabled[0m
+[0;32mI (608) wifi:config nano formating: disabled[0m
+[0;32mI (608) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (618) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (618) wifi:Init management short buffer num: 32[0m
+[0;32mI (628) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (628) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (628) wifi:Init static rx buffer num: 10[0m
+[0;32mI (638) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (638) wifi_init: rx ba win: 6[0m
+[0;32mI (648) wifi_init: accept mbox: 6[0m
+[0;32mI (648) wifi_init: tcpip mbox: 32[0m
+[0;32mI (648) wifi_init: udp mbox: 6[0m
+[0;32mI (658) wifi_init: tcp mbox: 6[0m
+[0;32mI (658) wifi_init: tcp tx win: 5760[0m
+[0;32mI (668) wifi_init: tcp rx win: 5760[0m
+[0;32mI (668) wifi_init: tcp mss: 1440[0m
+[0;32mI (668) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (678) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;33mW (678) wifi:Password length matches WPA2 standards, authmode threshold changes from OPEN to WPA2[0m
+[0;32mI (688) phy_init: phy_version 4830,54550f7,Jun 20 2024,14:22:08[0m
+[0;32mI (768) wifi:mode : sta (44:1d:64:be:26:10)[0m
+[0;32mI (768) wifi:enable tsf[0m
+[0;32mI (768) DHT_MQTT: wifi_init_sta finished.[0m
+[0;31mE (778) esp-tls: couldn't get hostname for :broker.hivemq.com: getaddrinfo() returns 202, addrinfo=0x0[0m
+[0;31mE (778) transport_base: Failed to open a new connection: 32769[0m
+[0;31mE (788) mqtt_client: Error transport connect[0m
+[0;32mI (788) wifi:new:<6,1>, old:<1,0>, ap:<255,255>, sta:<6,1>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (798) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (808) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (818) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (828) wifi:<ba-add>idx:0 (ifx:0, 1c:44:19:49:36:5a), tid:0, ssn:0, winSize:64[0m
+[0;32mI (858) wifi:connected with Kasnet 0323777213, aid = 3, channel 6, 40U, bssid = 1c:44:19:49:36:5a[0m
+[0;32mI (858) wifi:security: WPA2-PSK, phy: bgn, rssi: -59[0m
+[0;32mI (858) wifi:pm start, type: 1[0m
+
+[0;32mI (858) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (918) wifi:AP's beacon interval = 102400 us, DTIM period = 1[0m
+[0;31mE (2998) DHT_MQTT: DHT read error: -1[0m
+[0;32mI (4368) esp_netif_handlers: sta ip: 192.168.100.244, mask: 255.255.255.0, gw: 192.168.100.1[0m
+[0;32mI (4368) DHT_MQTT: Got IP:192.168.100.244[0m
+[0;31mE (5208) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (7418) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (9628) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (11838) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (14048) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (16258) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (18468) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (20678) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (22788) esp-tls: couldn't get hostname for :broker.hivemq.com: getaddrinfo() returns 202, addrinfo=0x0[0m
+[0;31mE (22788) transport_base: Failed to open a new connection: 32769[0m
+[0;31mE (22788) mqtt_client: Error transport connect[0m
+[0;31mE (22888) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (25098) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (27308) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (29518) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (31728) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (33938) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (36148) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (38358) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (40568) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (42778) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (44798) esp-tls: couldn't get hostname for :broker.hivemq.com: getaddrinfo() returns 202, addrinfo=0x0[0m
+[0;31mE (44798) transport_base: Failed to open a new connection: 32769[0m
+[0;31mE (44798) mqtt_client: Error transport connect[0m
+[0;31mE (44988) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (47198) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (49408) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (51618) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (53828) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (56038) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (58248) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (60458) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (62668) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (64878) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (66808) esp-tls: couldn't get hostname for :broker.hivemq.com: getaddrinfo() returns 202, addrinfo=0x0[0m
+[0;31mE (66808) transport_base: Failed to open a new connection: 32769[0m
+[0;31mE (66808) mqtt_client: Error transport connect[0m
+[0;31mE (67088) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (40568) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (42778) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (44798) esp-tls: couldn't get hostname for :broker.hivemq.com: getaddrinfo() returns 202, addrinfo=0x0[0m
+[0;31mE (44798) transport_base: Failed to open a new connection: 32769[0m
+[0;31mE (44798) mqtt_client: Error transport connect[0m
+[0;31mE (44988) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (47198) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (49408) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (51618) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (53828) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (56038) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (58248) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (60458) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (62668) DHT_MQTT: DHT read error: -1[0m
+����������������������������������������������������������������[0;31mE (64878) DHT_MQTT: DHT read error: -1[0m
+����������������������������������������������������������������;31mE (66808) esp-tls: couldn't get hostname for :broker.hivemq.com: getaddrinfo() returns 202, addrinfo=0x0[0m
+[0;31mE (66808) transport_base: Failed to open a new connection: 32769[0m
+[0;31mE (66808) mqtt_client: Error transport connect[0m
+[0;31mE (67088) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (69298) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (40568) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (42778) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (44798) esp-tls: couldn't get hostname for :broker.hivemq.com: getaddrinfo() returns 202, addrinfo=0x0[0m
+[0;31mE (44798) transport_base: Failed to open a new connection: 32769[0m
+[0;31mE (44798) mqtt_client: Error transport connect[0m
+[0;31mE (44988) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (47198) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (49408) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (51618) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (53828) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (56038) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (58248) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (60458) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (62668) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (64878) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (66808) esp-tls: couldn't get hostname for :broker.hivemq.com: getaddrinfo() returns 202, addrinfo=0x0[0m
+[0;31mE (66808) transport_base: Failed to open a new connection: 32769[0m
+[0;31mE (66808) mqtt_client: Error transport connect[0m
+[0;31mE (67088) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (69298) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (71508) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (73718) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (75928) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (78138) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (80348) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (82558) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (84768) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (42778) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (44798) esp-tls: couldn't get hostname for :broker.hivemq.com: getaddrinfo() returns 202, addrinfo=0x0[0m
+[0;31mE (44798) transport_base: Failed to open a new connection: 32769[0m
+[0;31mE (44798) mqtt_client: Error transport connect[0m
+[0;31mE (44988) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (47198) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (49408) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (51618) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (53828) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (56038) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (58248) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (60458) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (62668) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (64878) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (66808) esp-tls: couldn't get hostname for :broker.hivemq.com: getaddrinfo() returns 202, addrinfo=0x0[0m
+[0;31mE (66808) transport_base: Failed to open a new connection: 32769[0m
+[0;31mE (66808) mqtt_client: Error transport connect[0m
+[0;31mE (67088) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (69298) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (71508) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (73718) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (75928) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (78138) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (80348) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (82558) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (84768) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (86978) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (88818) esp-tls: couldn't get hostname for :broker.hivemq.com: getaddrinfo() returns 202, addrinfo=0x0[0m
+[0;31mE (88818) transport_base: Failed to open a new connection: 32769[0m
+[0;31mE (88818) mqtt_client: Error transport connect[0m
+[0;31mE (89188) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (91398) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (93608) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (95818) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (98028) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (100238) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (102448) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (104658) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (106868) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (109078) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (110828) esp-tls: couldn't get hostname for :broker.hivemq.com: getaddrinfo() returns 202, addrinfo=0x0[0m
+[0;31mE (110828) transport_base: Failed to open a new connection: 32769[0m
+[0;31mE (110828) mqtt_client: Error transport connect[0m
+[0;31mE (111288) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (113498) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (115708) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (117918) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (120128) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (122338) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (124548) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (126758) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (128968) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (131178) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (132838) esp-tls: couldn't get hostname for :broker.hivemq.com: getaddrinfo() returns 202, addrinfo=0x0[0m
+[0;31mE (132838) transport_base: Failed to open a new connection: 32769[0m
+[0;31mE (132838) mqtt_client: Error transport connect[0m
+[0;31mE (133388) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (135598) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (137808) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (140018) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (142228) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (144438) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (146648) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (148858) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (151068) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (153278) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (154848) esp-tls: couldn't get hostname for :broker.hivemq.com: getaddrinfo() returns 202, addrinfo=0x0[0m
+[0;31mE (154848) transport_base: Failed to open a new connection: 32769[0m
+[0;31mE (154848) mqtt_client: Error transport connect[0m
+[0;31mE (155488) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (157698) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (159908) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (162118) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (164328) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (166538) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (168748) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (170958) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (173168) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (175378) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (176858) esp-tls: couldn't get hostname for :broker.hivemq.com: getaddrinfo() returns 202, addrinfo=0x0[0m
+[0;31mE (176858) transport_base: Failed to open a new connection: 32769[0m
+[0;31mE (176858) mqtt_client: Error transport connect[0m
+[0;31mE (177588) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (179798) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (182008) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (184218) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (186428) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (188638) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (190848) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (193058) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (195268) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (197478) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (198868) esp-tls: couldn't get hostname for :broker.hivemq.com: getaddrinfo() returns 202, addrinfo=0x0[0m
+[0;31mE (198868) transport_base: Failed to open a new connection: 32769[0m
+[0;31mE (198868) mqtt_client: Error transport connect[0m
+[0;31mE (199688) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (201898) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (204108) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (206318) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (208528) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (210738) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (212948) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (215158) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (217368) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (219578) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (220878) esp-tls: couldn't get hostname for :broker.hivemq.com: getaddrinfo() returns 202, addrinfo=0x0[0m
+[0;31mE (220878) transport_base: Failed to open a new connection: 32769[0m
+[0;31mE (220878) mqtt_client: Error transport connect[0m
+[0;31mE (221788) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (223998) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (226208) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (228418) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (230628) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (232838) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (235048) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (237258) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (239468) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (241678) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (242888) esp-tls: couldn't get hostname for :broker.hivemq.com: getaddrinfo() returns 202, addrinfo=0x0[0m
+[0;31mE (242888) transport_base: Failed to open a new connection: 32769[0m
+[0;31mE (242888) mqtt_client: Error transport connect[0m
+[0;31mE (243888) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (246098) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (248308) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (250518) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (252728) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (254938) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (257148) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (259358) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (261568) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (263778) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (264898) esp-tls: couldn't get hostname for :broker.hivemq.com: getaddrinfo() returns 202, addrinfo=0x0[0m
+[0;31mE (264898) transport_base: Failed to open a new connection: 32769[0m
+[0;31mE (264898) mqtt_client: Error transport connect[0m
+[0;31mE (265988) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (268198) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (270408) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (272618) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (274828) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (277038) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (279248) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (281458) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (283668) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (285878) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (286908) esp-tls: couldn't get hostname for :broker.hivemq.com: getaddrinfo() returns 202, addrinfo=0x0[0m
+[0;31mE (286908) transport_base: Failed to open a new connection: 32769[0m
+[0;31mE (286908) mqtt_client: Error transport connect[0m
+[0;31mE (288088) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (290298) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (292508) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (294718) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (296928) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (299138) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (301348) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (303558) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (305768) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (307978) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (308918) esp-tls: couldn't get hostname for :broker.hivemq.com: getaddrinfo() returns 202, addrinfo=0x0[0m
+[0;31mE (308918) transport_base: Failed to open a new connection: 32769[0m
+[0;31mE (308918) mqtt_client: Error transport connect[0m
+[0;31mE (310188) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (312398) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (314608) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (316818) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (319028) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (321238) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (323448) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (325658) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (327868) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (330078) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (330928) esp-tls: couldn't get hostname for :broker.hivemq.com: getaddrinfo() returns 202, addrinfo=0x0[0m
+[0;31mE (330928) transport_base: Failed to open a new connection: 32769[0m
+[0;31mE (330928) mqtt_client: Error transport connect[0m
+[0;31mE (332288) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (334498) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (336708) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (338918) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (341128) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (343338) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (345548) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (347758) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (349968) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (352178) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (352938) esp-tls: couldn't get hostname for :broker.hivemq.com: getaddrinfo() returns 202, addrinfo=0x0[0m
+[0;31mE (352938) transport_base: Failed to open a new connection: 32769[0m
+[0;31mE (352938) mqtt_client: Error transport connect[0m
+[0;31mE (354388) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (356598) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (358808) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (361018) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (363228) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (365438) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (367648) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (369858) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (372068) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (374278) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (374948) esp-tls: couldn't get hostname for :broker.hivemq.com: getaddrinfo() returns 202, addrinfo=0x0[0m
+[0;31mE (374948) transport_base: Failed to open a new connection: 32769[0m
+[0;31mE (374948) mqtt_client: Error transport connect[0m
+[0;31mE (376488) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (378698) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (380908) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (383118) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (385328) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (387538) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (389748) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (391958) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (394168) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (396378) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (396958) esp-tls: couldn't get hostname for :broker.hivemq.com: getaddrinfo() returns 202, addrinfo=0x0[0m
+[0;31mE (396958) transport_base: Failed to open a new connection: 32769[0m
+[0;31mE (396958) mqtt_client: Error transport connect[0m
+[0;31mE (398588) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (400798) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (403008) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (405218) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (407428) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (409638) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (411848) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (414058) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (416268) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (418478) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (418968) esp-tls: couldn't get hostname for :broker.hivemq.com: getaddrinfo() returns 202, addrinfo=0x0[0m
+[0;31mE (418968) transport_base: Failed to open a new connection: 32769[0m
+[0;31mE (418968) mqtt_client: Error transport connect[0m
+[0;31mE (420688) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (422898) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (425108) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (427318) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (429528) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (431738) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (433948) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (436158) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (438368) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (440578) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (440978) esp-tls: couldn't get hostname for :broker.hivemq.com: getaddrinfo() returns 202, addrinfo=0x0[0m
+[0;31mE (440978) transport_base: Failed to open a new connection: 32769[0m
+[0;31mE (440978) mqtt_client: Error transport connect[0m
+[0;31mE (442788) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (444998) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (447208) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (449418) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (451628) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (453838) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (456048) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (458258) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (460468) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (462678) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (462988) esp-tls: couldn't get hostname for :broker.hivemq.com: getaddrinfo() returns 202, addrinfo=0x0[0m
+[0;31mE (462988) transport_base: Failed to open a new connection: 32769[0m
+[0;31mE (462988) mqtt_client: Error transport connect[0m
+[0;31mE (464888) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (467098) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (469308) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (471518) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (473728) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (475938) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (478148) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (480358) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (482568) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (484778) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (484998) esp-tls: couldn't get hostname for :broker.hivemq.com: getaddrinfo() returns 202, addrinfo=0x0[0m
+[0;31mE (484998) transport_base: Failed to open a new connection: 32769[0m
+[0;31mE (484998) mqtt_client: Error transport connect[0m
+[0;31mE (486988) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (489198) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (491408) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (493618) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (495828) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (498038) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (500248) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (502458) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (504668) DHT_MQTT: DHT read error: -1[0m
+[0;32mI (505488) DHT_MQTT: Connected to MQTT Broker[0m
+[0;31mE (506878) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (509088) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (511298) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (513508) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (515718) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (517928) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (520138) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (522348) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (524558) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (526768) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (528978) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (531188) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (533398) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (535608) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (537818) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (540028) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (542238) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (544448) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (546658) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (548868) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (551078) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (553288) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (555498) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (557708) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (559918) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (562128) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (564338) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (566548) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (568758) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (570968) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (573178) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (575388) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (577598) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (579808) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (582018) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (584228) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (586438) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (588648) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (590858) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (593068) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (595278) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (597488) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (599698) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (601908) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (604118) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (606328) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (608538) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (610748) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (612958) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (615168) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (617378) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (619588) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (621798) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (624008) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (626218) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (628428) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (630638) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (632848) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (635058) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (637268) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (639478) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (641688) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (643898) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (646108) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (648318) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (650528) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (652738) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (654948) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (657158) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (659368) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (661578) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (663788) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (665998) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (668208) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (670418) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (672628) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (674838) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (677048) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (679258) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (681468) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (683678) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (685888) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (688098) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (690308) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (692518) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (694728) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (696938) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (699148) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (701358) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (703568) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (705778) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (707988) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (710198) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (712408) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (714618) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (716828) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (719038) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (721248) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (723458) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (725668) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (727878) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (730088) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (732298) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (734508) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (736718) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (738928) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (741138) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (743348) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (745558) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (747768) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (749978) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (752188) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (754398) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (756608) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (758818) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (761028) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (763238) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (765448) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (767658) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (769868) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (772078) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (774288) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (776498) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (778708) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (780918) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (783128) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (785338) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (787548) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (789758) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (791968) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (794178) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (796388) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (798598) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (800808) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (803018) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (805228) DHT_MQTT: DHT read error: -1[0m
+[0;31mE (807438) DHT_MQTT: DHT read error: -1[0m
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x17 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:7176
+load:0x40078000,len:15564
+ho 0 tail 12 room 4
+load:0x40080400,len:4
+load:0x40080404,len:3904
+entry 0x40080640
+[0;32mI (31) boot: ESP-IDF v5.3.1-dirty 2nd stage bootloader[0m
+[0;32mI (31) boot: compile time Aug 16 2025 19:49:41[0m
+[0;32mI (31) boot: Multicore bootloader[0m
+[0;32mI (36) boot: chip revision: v3.1[0m
+[0;32mI (40) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (44) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (49) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (53) boot: Enabling RNG early entropy source...[0m
+[0;32mI (59) boot: Partition Table:[0m
+[0;32mI (62) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (70) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (77) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (85) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (92) boot: End of partition table[0m
+[0;32mI (96) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=25014h (151572) map[0m
+[0;32mI (157) esp_image: segment 1: paddr=0003503c vaddr=3ffb0000 size=03f38h ( 16184) load[0m
+[0;32mI (163) esp_image: segment 2: paddr=00038f7c vaddr=40080000 size=0709ch ( 28828) load[0m
+[0;32mI (175) esp_image: segment 3: paddr=00040020 vaddr=400d0020 size=9c63ch (640572) map[0m
+[0;32mI (394) esp_image: segment 4: paddr=000dc664 vaddr=4008709c size=103f4h ( 66548) load[0m
+[0;32mI (432) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (432) boot: Disabling RNG early entropy source...[0m
+[0;32mI (444) cpu_start: Multicore app[0m
+[0;32mI (453) cpu_start: Pro cpu start user code[0m
+[0;32mI (453) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (453) app_init: Application information:[0m
+[0;32mI (456) app_init: Project name:     my_dht_project[0m
+[0;32mI (461) app_init: App version:      1[0m
+[0;32mI (466) app_init: Compile time:     Aug 16 2025 21:23:39[0m
+[0;32mI (472) app_init: ELF file SHA256:  de0a02c78...[0m
+[0;32mI (477) app_init: ESP-IDF:          v5.3.1-dirty[0m
+[0;32mI (482) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (487) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (492) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (497) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (504) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (510) heap_init: At 3FFB8750 len 000278B0 (158 KiB): DRAM[0m
+[0;32mI (516) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (523) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (529) heap_init: At 40097490 len 00008B70 (34 KiB): IRAM[0m
+[0;32mI (537) spi_flash: detected chip: generic[0m
+[0;32mI (540) spi_flash: flash io: dio[0m
+[0;33mW (544) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (558) main_task: Started on CPU0[0m
+[0;32mI (568) main_task: Calling app_main()[0m
+[0;32mI (598) wifi:wifi driver task: 3ffc0680, prio:23, stack:6656, core=0[0m
+[0;32mI (608) wifi:wifi firmware version: ccaebfa[0m
+[0;32mI (608) wifi:wifi certification version: v7.0[0m
+[0;32mI (608) wifi:config NVS flash: enabled[0m
+[0;32mI (608) wifi:config nano formating: disabled[0m
+[0;32mI (608) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (618) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (618) wifi:Init management short buffer num: 32[0m
+[0;32mI (628) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (628) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (628) wifi:Init static rx buffer num: 10[0m
+[0;32mI (638) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (638) wifi_init: rx ba win: 6[0m
+[0;32mI (648) wifi_init: accept mbox: 6[0m
+[0;32mI (648) wifi_init: tcpip mbox: 32[0m
+[0;32mI (648) wifi_init: udp mbox: 6[0m
+[0;32mI (658) wifi_init: tcp mbox: 6[0m
+[0;32mI (658) wifi_init: tcp tx win: 5760[0m
+[0;32mI (668) wifi_init: tcp rx win: 5760[0m
+[0;32mI (668) wifi_init: tcp mss: 1440[0m
+[0;32mI (668) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (678) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;33mW (678) wifi:Password length matches WPA2 standards, authmode threshold changes from OPEN to WPA2[0m
+[0;32mI (688) phy_init: phy_version 4830,54550f7,Jun 20 2024,14:22:08[0m
+[0;33mW (768) phy_init: saving new calibration data because of checksum failure, mode(0)[0m
+[0;32mI (788) wifi:mode : sta (44:1d:64:be:26:10)[0m
+[0;32mI (788) wifi:enable tsf[0m
+[0;32mI (788) DHT_MQTT: wifi_init_sta finished.[0m
+[0;31mE (798) esp-tls: couldn't get hostname for :broker.hivemq.com: getaddrinfo() returns 202, addrinfo=0x0[0m
+[0;31mE (798) transport_base: Failed to open a new connection: 32769[0m
+[0;31mE (808) mqtt_client: Error transport connect[0m
+[0;32mI (828) wifi:new:<6,1>, old:<1,0>, ap:<255,255>, sta:<6,1>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (838) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (838) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (848) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (868) wifi:<ba-add>idx:0 (ifx:0, 1c:44:19:49:36:5a), tid:0, ssn:0, winSize:64[0m
+[0;32mI (878) wifi:connected with Kasnet 0323777213, aid = 3, channel 6, 40U, bssid = 1c:44:19:49:36:5a[0m
+[0;32mI (878) wifi:security: WPA2-PSK, phy: bgn, rssi: -64[0m
+[0;32mI (888) wifi:pm start, type: 1[0m
+
+[0;32mI (888) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (928) wifi:AP's beacon interval = 102400 us, DTIM period = 1[0m
+[0;32mI (2398) esp_netif_handlers: sta ip: 192.168.100.244, mask: 255.255.255.0, gw: 192.168.100.1[0m
+[0;32mI (2398) DHT_MQTT: Got IP:192.168.100.244[0m
+[0;31mE (3018) DH

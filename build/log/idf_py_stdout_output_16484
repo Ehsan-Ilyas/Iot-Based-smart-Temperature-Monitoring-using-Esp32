@@ -1,0 +1,431 @@
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x17 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:7176
+load:0x40078000,len:15564
+ho 0 tail 12 room 4
+load:0x40080400,len:4
+load:0x40080404,len:3904
+entry 0x40080640
+[0;32mI (31) boot: ESP-IDF v5.3.1-dirty 2nd stage bootloader[0m
+[0;32mI (31) boot: compile time Aug 16 2025 19:49:41[0m
+[0;32mI (31) boot: Multicore bootloader[0m
+[0;32mI (36) boot: chip revision: v3.1[0m
+[0;32mI (40) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (44) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (49) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (53) boot: Enabling RNG early entropy source...[0m
+[0;32mI (59) boot: Partition Table:[0m
+[0;32mI (62) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (70) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (77) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (85) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (92) boot: End of partition table[0m
+[0;32mI (96) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=247cch (149452) map[0m
+[0;32mI (156) esp_image: segment 1: paddr=000347f4 vaddr=3ffb0000 size=03f38h ( 16184) load[0m
+[0;32mI (162) esp_image: segment 2: paddr=00038734 vaddr=40080000 size=078e4h ( 30948) load[0m
+[0;32mI (175) esp_image: segment 3: paddr=00040020 vaddr=400d0020 size=9bbd8h (637912) map[0m
+[0;32mI (393) esp_image: segment 4: paddr=000dbc00 vaddr=400878e4 size=0fbach ( 64428) load[0m
+[0;32mI (431) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (431) boot: Disabling RNG early entropy source...[0m
+[0;32mI (443) cpu_start: Multicore app[0m
+[0;32mI (451) cpu_start: Pro cpu start user code[0m
+[0;32mI (451) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (451) app_init: Application information:[0m
+[0;32mI (454) app_init: Project name:     my_dht_project[0m
+[0;32mI (460) app_init: App version:      1[0m
+[0;32mI (464) app_init: Compile time:     Aug 16 2025 21:23:39[0m
+[0;32mI (470) app_init: ELF file SHA256:  392660729...[0m
+[0;32mI (475) app_init: ESP-IDF:          v5.3.1-dirty[0m
+[0;32mI (481) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (485) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (490) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (496) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (503) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (509) heap_init: At 3FFB8748 len 000278B8 (158 KiB): DRAM[0m
+[0;32mI (515) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (521) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (528) heap_init: At 40097490 len 00008B70 (34 KiB): IRAM[0m
+[0;32mI (535) spi_flash: detected chip: generic[0m
+[0;32mI (538) spi_flash: flash io: dio[0m
+[0;33mW (542) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (556) main_task: Started on CPU0[0m
+[0;32mI (566) main_task: Calling app_main()[0m
+[0;32mI (596) wifi:wifi driver task: 3ffc06d4, prio:23, stack:6656, core=0[0m
+[0;32mI (606) wifi:wifi firmware version: ccaebfa[0m
+[0;32mI (606) wifi:wifi certification version: v7.0[0m
+[0;32mI (606) wifi:config NVS flash: enabled[0m
+[0;32mI (606) wifi:config nano formating: disabled[0m
+[0;32mI (606) wifi:Init data frame dynamic rx buffer num: 32[0m
+I (616) wifi:Init static rx mgmt buffer num: 5
+[0;32mI (616) wifi:Init management short buffer num: 32[0m
+[0;32mI (626) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (626) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (636) wifi:Init static rx buffer num: 10[0m
+[0;32mI (636) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (636) wifi_init: rx ba win: 6[0m
+[0;32mI (646) wifi_init: accept mbox: 6[0m
+[0;32mI (646) wifi_init: tcpip mbox: 32[0m
+[0;32mI (646) wifi_init: udp mbox: 6[0m
+[0;32mI (656) wifi_init: tcp mbox: 6[0m
+[0;32mI (656) wifi_init: tcp tx win: 5760[0m
+[0;32mI (666) wifi_init: tcp rx win: 5760[0m
+[0;32mI (666) wifi_init: tcp mss: 1440[0m
+[0;32mI (666) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (676) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (686) phy_init: phy_version 4830,54550f7,Jun 20 2024,14:22:08[0m
+[0;32mI (756) wifi:mode : sta (44:1d:64:be:26:10)[0m
+[0;32mI (756) wifi:enable tsf[0m
+[0;31mE (766) esp-tls: couldn't get hostname for :broker.hivemq.com: getaddrinfo() returns 202, addrinfo=0x0[0m
+[0;31mE (766) transport_base: Failed to open a new connection: 32769[0m
+[0;31mE (776) mqtt_client: Error transport connect[0m
+[0;32mI (806) DHT_MQTT: Temp: 34°C  Hum: 74%[0m
+[0;32mI (806) main_task: Returned from app_main()[0m
+[0;32mI (3176) DHT_MQTT: Retrying WiFi...[0m
+[0;32mI (5596) DHT_MQTT: Retrying WiFi...[0m
+[0;32mI (5826) DHT_MQTT: Temp: 34°C  Hum: 75%[0m
+[0;32mI (8006) DHT_MQTT: Retrying WiFi...[0m
+[0;32mI (10426) DHT_MQTT: Retrying WiFi...[0m
+[0;32mI (10846) DHT_MQTT: Temp: 34°C  Hum: 75%[0m
+[0;32mI (12836) DHT_MQTT: Retrying WiFi...[0m
+[0;32mI (15256) DHT_MQTT: Retrying WiFi...[0m
+[0;31mE (15776) esp-tls: couldn't get hostname for :broker.hivemq.com: getaddrinfo() returns 202, addrinfo=0x0[0m
+[0;31mE (15776) transport_base: Failed to open a new connection: 32769[0m
+[0;31mE (15776) mqtt_client: Error transport connect[0m
+[0;32mI (15866) DHT_MQTT: Temp: 34°C  Hum: 75%[0m
+[0;32mI (17666) DHT_MQTT: Retrying WiFi...[0m
+[0;32mI (20086) DHT_MQTT: Retrying WiFi...[0m
+[0;32mI (20886) DHT_MQTT: Temp: 34°C  Hum: 75%[0m
+[0;32mI (22496) DHT_MQTT: Retrying WiFi...[0m
+[0;32mI (24906) DHT_MQTT: Retrying WiFi...[0m
+[0;32mI (25906) DHT_MQTT: Temp: 34°C  Hum: 75%[0m
+[0;32mI (27326) DHT_MQTT: Retrying WiFi...[0m
+[0;32mI (29736) DHT_MQTT: Retrying WiFi...[0m
+[0;31mE (30786) esp-tls: couldn't get hostname for :broker.hivemq.com: getaddrinfo() returns 202, addrinfo=0x0[0m
+[0;31mE (30786) transport_base: Failed to open a new connection: 32769[0m
+[0;31mE (30786) mqtt_client: Error transport connect[0m
+[0;32mI (30926) DHT_MQTT: Temp: 34°C  Hum: 75%[0m
+[0;32mI (32156) DHT_MQTT: Retrying WiFi...[0m
+[0;32mI (34566) DHT_MQTT: Retrying WiFi...[0m
+[0;32mI (35946) DHT_MQTT: Temp: 34°C  Hum: 75%[0m
+[0;32mI (36986) DHT_MQTT: Retrying WiFi...[0m
+[0;32mI (39396) DHT_MQTT: Retrying WiFi...[0m
+����������������������������������������������������������������[0;32mI (40966) DHT_MQTT: Temp: 34°C  Hum: 75%[0m
+[0;32mI (41816) DHT_MQTT: Retrying WiFi...[0m
+[0;32mI (44226) DHT_MQTT: Retrying WiFi...[0m
+[0;31mE (45796) esp-tls: couldn't get hostname for :broker.hivemq.com: getaddrinfo() returns 202, addrinfo=0x0[0m
+[0;31mE (45796) transport_base: Failed to open a new connection: 32769[0m
+[0;31mE (45796) mqtt_client: Error transport connect[0m
+[0;32mI (45986) DHT_MQTT: Temp: 34°C  Hum: 75%[0m
+[0;32mI (46636) DHT_MQTT: Retrying WiFi...[0m
+[0;32mI (49056) DHT_MQTT: Retrying WiFi...[0m
+[0;32mI (51006) DHT_MQTT: Temp: 34°C  Hum: 75%[0m
+[0;32mI (51466) DHT_MQTT: Retrying WiFi...[0m
+[0;32mI (53886) DHT_MQTT: Retrying WiFi...[0m
+[0;32mI (56026) DHT_MQTT: Temp: 34°C  Hum: 75%[0m
+[0;32mI (56296) DHT_MQTT: Retrying WiFi...[0m
+[0;32mI (58716) DHT_MQTT: Retrying WiFi...[0m
+[0;31mE (60806) esp-tls: couldn't get hostname for :broker.hivemq.com: getaddrinfo() returns 202, addrinfo=0x0[0m
+[0;31mE (60806) transport_base: Failed to open a new connection: 32769[0m
+[0;31mE (60806) mqtt_client: Error transport connect[0m
+[0;32mI (61046) DHT_MQTT: Temp: 34°C  Hum: 75%[0m
+[0;32mI (61126) DHT_MQTT: Retrying WiFi...[0m
+[0;32mI (63546) DHT_MQTT: Retrying WiFi...[0m
+[0;32mI (65956) DHT_MQTT: Retrying WiFi...[0m
+[0;32mI (66066) DHT_MQTT: Temp: 34°C  Hum: 75%[0m
+[0;32mI (68366) DHT_MQTT: Retrying WiFi...[0m
+[0;32mI (70786) DHT_MQTT: Retrying WiFi...[0m
+[0;32mI (71086) DHT_MQTT: Temp: 34°C  Hum: 75%[0m
+[0;32mI (73196) DHT_MQTT: Retrying WiFi...[0m
+[0;32mI (75616) DHT_MQTT: Retrying WiFi...[0m
+[0;31mE (75816) esp-tls: couldn't get hostname for :broker.hivemq.com: getaddrinfo() returns 202, addrinfo=0x0[0m
+[0;31mE (75816) transport_base: Failed to open a new connection: 32769[0m
+[0;31mE (75816) mqtt_client: Error transport connect[0m
+[0;32mI (76106) DHT_MQTT: Temp: 34°C  Hum: 75%[0m
+[0;32mI (78026) DHT_MQTT: Retrying WiFi...[0m
+[0;32mI (80446) DHT_MQTT: Retrying WiFi...[0m
+[0;32mI (81126) DHT_MQTT: Temp: 34°C  Hum: 75%[0m
+[0;32mI (82856) DHT_MQTT: Retrying WiFi...[0m
+[0;32mI (85266) DHT_MQTT: Retrying WiFi...[0m
+[0;32mI (86146) DHT_MQTT: Temp: 34°C  Hum: 75%[0m
+[0;32mI (87686) DHT_MQTT: Retrying WiFi...[0m
+[0;32mI (90096) DHT_MQTT: Retrying WiFi...[0m
+[0;31mE (90826) esp-tls: couldn't get hostname for :broker.hivemq.com: getaddrinfo() returns 202, addrinfo=0x0[0m
+[0;31mE (90826) transport_base: Failed to open a new connection: 32769[0m
+[0;31mE (90826) mqtt_client: Error transport connect[0m
+[0;32mI (91166) DHT_MQTT: Temp: 34°C  Hum: 75%[0m
+[0;32mI (92516) DHT_MQTT: Retrying WiFi...[0m
+[0;32mI (94926) DHT_MQTT: Retrying WiFi...[0m
+[0;32mI (96186) DHT_MQTT: Temp: 34°C  Hum: 75%[0m
+[0;32mI (97346) DHT_MQTT: Retrying WiFi...[0m
+[0;32mI (99756) DHT_MQTT: Retrying WiFi...[0m
+[0;32mI (101206) DHT_MQTT: Temp: 34°C  Hum: 75%[0m
+[0;32mI (102176) DHT_MQTT: Retrying WiFi...[0m
+[0;32mI (104586) DHT_MQTT: Retrying WiFi...[0m
+[0;31mE (105836) esp-tls: couldn't get hostname for :broker.hivemq.com: getaddrinfo() returns 202, addrinfo=0x0[0m
+[0;31mE (105836) transport_base: Failed to open a new connection: 32769[0m
+[0;31mE (105836) mqtt_client: Error transport connect[0m
+[0;32mI (106226) DHT_MQTT: Temp: 34°C  Hum: 75%[0m
+[0;32mI (107006) DHT_MQTT: Retrying WiFi...[0m
+[0;32mI (109416) DHT_MQTT: Retrying WiFi...[0m
+[0;32mI (111246) DHT_MQTT: Temp: 34°C  Hum: 75%[0m
+[0;32mI (111826) DHT_MQTT: Retrying WiFi...[0m
+[0;32mI (114246) DHT_MQTT: Retrying WiFi...[0m
+[0;32mI (116266) DHT_MQTT: Temp: 34°C  Hum: 75%[0m
+[0;32mI (116656) DHT_MQTT: Retrying WiFi...[0m
+[0;32mI (119076) DHT_MQTT: Retrying WiFi...[0m
+[0;31mE (120846) esp-tls: couldn't get hostname for :broker.hivemq.com: getaddrinfo() returns 202, addrinfo=0x0[0m
+[0;31mE (120846) transport_base: Failed to open a new connection: 32769[0m
+[0;31mE (120846) mqtt_client: Error transport connect[0m
+[0;32mI (121286) DHT_MQTT: Temp: 34°C  Hum: 74%[0m
+[0;32mI (121486) DHT_MQTT: Retrying WiFi...[0m
+[0;32mI (123906) DHT_MQTT: Retrying WiFi...[0m
+[0;32mI (126306) DHT_MQTT: Temp: 34°C  Hum: 74%[0m
+[0;32mI (126316) DHT_MQTT: Retrying WiFi...[0m
+[0;32mI (128726) DHT_MQTT: Retrying WiFi...[0m
+[0;32mI (131146) DHT_MQTT: Retrying WiFi...[0m
+[0;32mI (131326) DHT_MQTT: Temp: 34°C  Hum: 75%[0m
+[0;32mI (133556) DHT_MQTT: Retrying WiFi...[0m
+[0;31mE (135856) esp-tls: couldn't get hostname for :broker.hivemq.com: getaddrinfo() returns 202, addrinfo=0x0[0m
+[0;31mE (135856) transport_base: Failed to open a new connection: 32769[0m
+[0;31mE (135856) mqtt_client: Error transport connect[0m
+[0;32mI (135976) DHT_MQTT: Retrying WiFi...[0m
+[0;32mI (136346) DHT_MQTT: Temp: 34°C  Hum: 74%[0m
+[0;32mI (138386) DHT_MQTT: Retrying WiFi...[0m
+[0;32mI (140806) DHT_MQTT: Retrying WiFi...[0m
+[0;32mI (141366) DHT_MQTT: Temp: 34°C  Hum: 74%[0m
+[0;32mI (143216) DHT_MQTT: Retrying WiFi...[0m
+[0;32mI (145636) DHT_MQTT: Retrying WiFi...[0m
+[0;32mI (146386) DHT_MQTT: Temp: 34°C  Hum: 74%[0m
+[0;32mI (148046) DHT_MQTT: Retrying WiFi...[0m
+[0;32mI (150456) DHT_MQTT: Retrying WiFi...[0m
+[0;31mE (150866) esp-tls: couldn't get hostname for :broker.hivemq.com: getaddrinfo() returns 202, addrinfo=0x0[0m
+[0;31mE (150866) transport_base: Failed to open a new connection: 32769[0m
+[0;31mE (150866) mqtt_client: Error transport connect[0m
+[0;32mI (151406) DHT_MQTT: Temp: 34°C  Hum: 74%[0m
+[0;32mI (152876) DHT_MQTT: Retrying WiFi...[0m
+[0;32mI (155286) DHT_MQTT: Retrying WiFi...[0m
+[0;32mI (156426) DHT_MQTT: Temp: 34°C  Hum: 74%[0m
+[0;32mI (157706) DHT_MQTT: Retrying WiFi...[0m
+[0;32mI (160116) DHT_MQTT: Retrying WiFi...[0m
+[0;32mI (161446) DHT_MQTT: Temp: 34°C  Hum: 74%[0m
+[0;32mI (162536) DHT_MQTT: Retrying WiFi...[0m
+[0;32mI (164946) DHT_MQTT: Retrying WiFi...[0m
+[0;31mE (165876) esp-tls: couldn't get hostname for :broker.hivemq.com: getaddrinfo() returns 202, addrinfo=0x0[0m
+[0;31mE (165876) transport_base: Failed to open a new connection: 32769[0m
+[0;31mE (165876) mqtt_client: Error transport connect[0m
+[0;32mI (166466) DHT_MQTT: Temp: 34°C  Hum: 74%[0m
+[0;32mI (167366) DHT_MQTT: Retrying WiFi...[0m
+[0;32mI (169776) DHT_MQTT: Retrying WiFi...[0m
+[0;32mI (171486) DHT_MQTT: Temp: 34°C  Hum: 74%[0m
+[0;32mI (172186) DHT_MQTT: Retrying WiFi...[0m
+[0;32mI (174606) DHT_MQTT: Retrying WiFi...[0m
+[0;32mI (176506) DHT_MQTT: Temp: 34°C  Hum: 74%[0m
+[0;32mI (177016) DHT_MQTT: Retrying WiFi...[0m
+[0;32mI (179436) DHT_MQTT: Retrying WiFi...[0m
+[0;31mE (180886) esp-tls: couldn't get hostname for :broker.hivemq.com: getaddrinfo() returns 202, addrinfo=0x0[0m
+[0;31mE (180886) transport_base: Failed to open a new connection: 32769[0m
+[0;31mE (180886) mqtt_client: Error transport connect[0m
+[0;32mI (181526) DHT_MQTT: Temp: 34°C  Hum: 74%[0m
+[0;32mI (181846) DHT_MQTT: Retrying WiFi...[0m
+[0;32mI (184266) DHT_MQTT: Retrying WiFi...[0m
+[0;32mI (186546) DHT_MQTT: Temp: 34°C  Hum: 74%[0m
+[0;32mI (186676) DHT_MQTT: Retrying WiFi...[0m
+[0;32mI (189086) DHT_MQTT: Retrying WiFi...[0m
+[0;32mI (191506) DHT_MQTT: Retrying WiFi...[0m
+[0;32mI (191566) DHT_MQTT: Temp: 34°C  Hum: 74%[0m
+[0;32mI (193916) DHT_MQTT: Retrying WiFi...[0m
+[0;31mE (195896) esp-tls: couldn't get hostname for :broker.hivemq.com: getaddrinfo() returns 202, addrinfo=0x0[0m
+[0;31mE (195896) transport_base: Failed to open a new connection: 32769[0m
+[0;31mE (195896) mqtt_client: Error transport connect[0m
+[0;32mI (196336) DHT_MQTT: Retrying WiFi...[0m
+[0;32mI (198746) DHT_MQTT: Retrying WiFi...[0m
+[0;32mI (201156) DHT_MQTT: Retrying WiFi...[0m
+[0;31mE (201586) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[0;31mE (201586) task_wdt:  - IDLE1 (CPU 1)[0m
+[0;31mE (201586) task_wdt: Tasks currently running:[0m
+[0;31mE (201586) task_wdt: CPU 0: IDLE0[0m
+[0;31mE (201586) task_wdt: CPU 1: dht_task[0m
+[0;31mE (201586) task_wdt: Print CPU 1 backtrace[0m
+
+
+Backtrace: 0x40084EEA:0x3FFB2530 0x40083315:0x3FFB2550 0x400D7CF2:0x3FFCA150 0x400D7D7D:0x3FFCA230 0x40089FD9:0x3FFCA290
+
+[0;32mI (203576) DHT_MQTT: Retrying WiFi...[0m
+[0;32mI (205986) DHT_MQTT: Retrying WiFi...[0m
+[0;31mE (206586) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[0;31mE (206586) task_wdt:  - IDLE1 (CPU 1)[0m
+[0;31mE (206586) task_wdt: Tasks currently running:[0m
+[0;31mE (206586) task_wdt: CPU 0: IDLE0[0m
+[0;31mE (206586) task_wdt: CPU 1: dht_task[0m
+[0;31mE (206586) task_wdt: Print CPU 1 backtrace[0m
+
+
+Backtrace: 0x40084EEA:0x3FFB2530 0x40083315:0x3FFB2550 0x400D7CF2:0x3FFCA150 0x400D7D7D:0x3FFCA230 0x40089FD9:0x3FFCA290
+
+[0;32mI (208416) DHT_MQTT: Retrying WiFi...[0m
+[0;32mI (210826) DHT_MQTT: Retrying WiFi...[0m
+[0;31mE (210906) esp-tls: couldn't get hostname for :broker.hivemq.com: getaddrinfo() returns 202, addrinfo=0x0[0m
+[0;31mE (210906) transport_base: Failed to open a new connection: 32769[0m
+[0;31mE (210906) mqtt_client: Error transport connect[0m
+[0;31mE (211586) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[0;31mE (211586) task_wdt:  - IDLE1 (CPU 1)[0m
+[0;31mE (211586) task_wdt: Tasks currently running:[0m
+[0;31mE (211586) task_wdt: CPU 0: IDLE0[0m
+[0;31mE (211586) task_wdt: CPU 1: dht_task[0m
+[0;31mE (211586) task_wdt: Print CPU 1 backtrace[0m
+
+
+Backtrace: 0x40084EEA:0x3FFB2530 0x40083315:0x3FFB2550 0x400D7CF2:0x3FFCA150 0x400D7D7D:0x3FFCA230 0x40089FD9:0x3FFCA290
+
+[0;32mI (213246) DHT_MQTT: Retrying WiFi...[0m
+[0;32mI (215656) DHT_MQTT: Retrying WiFi...[0m
+[0;31mE (216586) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[0;31mE (216586) task_wdt:  - IDLE1 (CPU 1)[0m
+[0;31mE (216586) task_wdt: Tasks currently running:[0m
+[0;31mE (216586) task_wdt: CPU 0: IDLE0[0m
+[0;31mE (216586) task_wdt: CPU 1: dht_task[0m
+[0;31mE (216586) task_wdt: Print CPU 1 backtrace[0m
+
+
+Backtrace: 0x40084EEA:0x3FFB2530 0x40083315:0x3FFB2550 0x400D7CF2:0x3FFCA150 0x400D7D7D:0x3FFCA230 0x40089FD9:0x3FFCA290
+
+[0;32mI (218076) DHT_MQTT: Retrying WiFi...[0m
+[0;32mI (220486) DHT_MQTT: Retrying WiFi...[0m
+[0;31mE (221586) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[0;31mE (221586) task_wdt:  - IDLE1 (CPU 1)[0m
+[0;31mE (221586) task_wdt: Tasks currently running:[0m
+[0;31mE (221586) task_wdt: CPU 0: IDLE0[0m
+[0;31mE (221586) task_wdt: CPU 1: dht_task[0m
+[0;31mE (221586) task_wdt: Print CPU 1 backtrace[0m
+
+
+Backtrace: 0x40084EEA:0x3FFB2530 0x40083315:0x3FFB2550 0x400D7CF2:0x3FFCA150 0x400D7D7D:0x3FFCA230 0x40089FD9:0x3FFCA290
+
+[0;32mI (222896) DHT_MQTT: Retrying WiFi...[0m
+[0;32mI (225316) DHT_MQTT: Retrying WiFi...[0m
+[0;31mE (225916) esp-tls: couldn't get hostname for :broker.hivemq.com: getaddrinfo() returns 202, addrinfo=0x0[0m
+[0;31mE (225916) transport_base: Failed to open a new connection: 32769[0m
+[0;31mE (225916) mqtt_client: Error transport connect[0m
+[0;31mE (226586) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[0;31mE (226586) task_wdt:  - IDLE1 (CPU 1)[0m
+[0;31mE (226586) task_wdt: Tasks currently running:[0m
+[0;31mE (226586) task_wdt: CPU 0: IDLE0[0m
+[0;31mE (226586) task_wdt: CPU 1: dht_task[0m
+[0;31mE (226586) task_wdt: Print CPU 1 backtrace[0m
+
+
+Backtrace: 0x40084EEA:0x3FFB2530 0x40083315:0x3FFB2550 0x400D7CF2:0x3FFCA150 0x400D7D7D:0x3FFCA230 0x40089FD9:0x3FFCA290
+
+[0;32mI (227726) DHT_MQTT: Retrying WiFi...[0m
+[0;32mI (230146) DHT_MQTT: Retrying WiFi...[0m
+[0;31mE (231586) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[0;31mE (231586) task_wdt:  - IDLE1 (CPU 1)[0m
+[0;31mE (231586) task_wdt: Tasks currently running:[0m
+[0;31mE (231586) task_wdt: CPU 0: IDLE0[0m
+[0;31mE (231586) task_wdt: CPU 1: dht_task[0m
+[0;31mE (231586) task_wdt: Print CPU 1 backtrace[0m
+
+
+Backtrace: 0x40084EEA:0x3FFB2530 0x40083315:0x3FFB2550 0x400D7CF2:0x3FFCA150 0x400D7D7D:0x3FFCA230 0x40089FD9:0x3FFCA290
+
+[0;32mI (232556) DHT_MQTT: Retrying WiFi...[0m
+[0;32mI (234966) DHT_MQTT: Retrying WiFi...[0m
+[0;31mE (236586) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[0;31mE (236586) task_wdt:  - IDLE1 (CPU 1)[0m
+[0;31mE (236586) task_wdt: Tasks currently running:[0m
+[0;31mE (236586) task_wdt: CPU 0: IDLE0[0m
+[0;31mE (236586) task_wdt: CPU 1: dht_task[0m
+[0;31mE (236586) task_wdt: Print CPU 1 backtrace[0m
+
+
+Backtrace: 0x40084EEA:0x3FFB2530 0x40083315:0x3FFB2550 0x400D7CF2:0x3FFCA150 0x400D7D7D:0x3FFCA230 0x40089FD9:0x3FFCA290
+
+[0;32mI (237386) DHT_MQTT: Retrying WiFi...[0m
+[0;32mI (239796) DHT_MQTT: Retrying WiFi...[0m
+[0;31mE (240926) esp-tls: couldn't get hostname for :broker.hivemq.com: getaddrinfo() returns 202, addrinfo=0x0[0m
+[0;31mE (240926) transport_base: Failed to open a new connection: 32769[0m
+[0;31mE (240926) mqtt_client: Error transport connect[0m
+[0;31mE (241586) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[0;31mE (241586) task_wdt:  - IDLE1 (CPU 1)[0m
+[0;31mE (241586) task_wdt: Tasks currently running:[0m
+[0;31mE (241586) task_wdt: CPU 0: IDLE0[0m
+[0;31mE (241586) task_wdt: CPU 1: dht_task[0m
+[0;31mE (241586) task_wdt: Print CPU 1 backtrace[0m
+
+
+Backtrace: 0x40084EEA:0x3FFB2530 0x40083315:0x3FFB2550 0x400D7CF2:0x3FFCA150 0x400D7D7D:0x3FFCA230 0x40089FD9:0x3FFCA290
+
+[0;32mI (242216) DHT_MQTT: Retrying WiFi...[0m
+[0;32mI (244626) DHT_MQTT: Retrying WiFi...[0m
+[0;31mE (246586) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[0;31mE (246586) task_wdt:  - IDLE1 (CPU 1)[0m
+[0;31mE (246586) task_wdt: Tasks currently running:[0m
+[0;31mE (246586) task_wdt: CPU 0: IDLE0[0m
+[0;31mE (246586) task_wdt: CPU 1: dht_task[0m
+[0;31mE (246586) task_wdt: Print CPU 1 backtrace[0m
+
+
+Backtrace: 0x40084EEA:0x3FFB2530 0x40083315:0x3FFB2550 0x400D7CF2:0x3FFCA150 0x400D7D7D:0x3FFCA230 0x40089FD9:0x3FFCA290
+
+[0;32mI (247036) DHT_MQTT: Retrying WiFi...[0m
+[0;32mI (249456) DHT_MQTT: Retrying WiFi...[0m
+[0;31mE (251586) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[0;31mE (251586) task_wdt:  - IDLE1 (CPU 1)[0m
+[0;31mE (251586) task_wdt: Tasks currently running:[0m
+[0;31mE (251586) task_wdt: CPU 0: IDLE0[0m
+[0;31mE (251586) task_wdt: CPU 1: dht_task[0m
+[0;31mE (251586) task_wdt: Print CPU 1 backtrace[0m
+
+
+Backtrace: 0x40084EEA:0x3FFB2530 0x40083315:0x3FFB2550 0x400D7CF2:0x3FFCA150 0x400D7D7D:0x3FFCA230 0x40089FD9:0x3FFCA290
+
+[0;32mI (251866) DHT_MQTT: Retrying WiFi...[0m
+[0;32mI (254286) DHT_MQTT: Retrying WiFi...[0m
+[0;31mE (255936) esp-tls: couldn't get hostname for :broker.hivemq.com: getaddrinfo() returns 202, addrinfo=0x0[0m
+[0;31mE (255936) transport_base: Failed to open a new connection: 32769[0m
+[0;31mE (255936) mqtt_client: Error transport connect[0m
+[0;31mE (256586) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[0;31mE (256586) task_wdt:  - IDLE1 (CPU 1)[0m
+[0;31mE (256586) task_wdt: Tasks currently running:[0m
+[0;31mE (256586) task_wdt: CPU 0: IDLE0[0m
+[0;31mE (256586) task_wdt: CPU 1: dht_task[0m
+[0;31mE (256586) task_wdt: Print CPU 1 backtrace[0m
+
+
+Backtrace: 0x40084EEA:0x3FFB2530 0x40083315:0x3FFB2550 0x400D7CF2:0x3FFCA150 0x400D7D7D:0x3FFCA230 0x40089FD9:0x3FFCA290
+
+[0;32mI (256696) DHT_MQTT: Retrying WiFi...[0m
+[0;32mI (259116) DHT_MQTT: Retrying WiFi...[0m
+[0;32mI (261526) DHT_MQTT: Retrying WiFi...[0m
+[0;31mE (261586) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[0;31mE (261586) task_wdt:  - IDLE1 (CPU 1)[0m
+[0;31mE (261586) task_wdt: Tasks currently running:[0m
+[0;31mE (261586) task_wdt: CPU 0: IDLE0[0m
+[0;31mE (261586) task_wdt: CPU 1: dht_task[0m
+[0;31mE (261586) task_wdt: Print CPU 1 backtrace[0m
+
+
+Backtrace: 0x40084EEA:0x3FFB2530 0x40083315:0x3FFB2550 0x400D7CF2:0x3FFCA150 0x400D7D7D:0x3FFCA230 0x40089FD9:0x3FFCA290
+
+[0;32mI (263936) DHT_MQTT: Retrying WiFi...[0m
+[0;32mI (266356) DHT_MQTT: Retrying WiFi...[0m
+[0;31mE (266586) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[0;31mE (266586) task_wdt:  - IDLE1 (CPU 1)[0m
+[0;31mE (266586) task_wdt: Tasks currently running:[0m
+[0;31mE (266586) task_wdt: CPU 0: IDLE0[0m
+[0;31mE (266586) task_wdt: CPU 1: dht_task[0m
+[0;31mE (266586) task_wdt: Print CPU 1 backtrace[0m
+
+
+Backtrace: 0x40084EEA:0x3FFB2530 0x40083315:0x3FFB2550 0x400D7CF2:0x3FFCA150 0x400D7D7D:0x3FFCA230 0x40089FD9:0x3FFCA290
+
+[0;32mI (268776) DHT_MQTT: Retrying WiFi...[0m
+[0;31mE (270946) esp-tls: couldn't get hostname for :broker.hivemq.com: getaddrinfo() returns 202, addrinfo=0x0[0m
+[0;31mE (270946) transport_base: Failed to open a new connection: 32769[0m
+[0;31mE (270946) mqtt_client: Error transport connect[0m
+[0;32mI (271196) DHT_MQTT: Retrying WiFi...[0m
+�����

@@ -1,0 +1,75 @@
+[0;33m--- Warning: GDB cannot open serial ports accessed as COMx[0m
+[0;33m--- Using \\.\COM6 instead...[0m
+[0;33m--- esp-idf-monitor 1.5.0 on \\.\COM6 115200[0m
+[0;33m--- Quit: Ctrl+] | Menu: Ctrl+T | Help: Ctrl+T followed by Ctrl+H[0m
+[0;33m--- 0x40080400: _init at ??:?
+[0m
+[0;33m--- 0x40084eea: esp_crosscore_isr at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/crosscore_int.c:73
+0x40083315: _xt_lowint1 at C:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/xtensa_vectors.S:1240
+0x400d7cf2: dht11_read at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:95 (discriminator 1)
+0x400d7d7d: dht_task at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:124
+0x40089fd9: vPortTaskWrapper at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:134
+[0m
+[0;33m--- 0x40084eea: esp_crosscore_isr at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/crosscore_int.c:73
+0x40083315: _xt_lowint1 at C:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/xtensa_vectors.S:1240
+0x400d7cf2: dht11_read at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:95 (discriminator 1)
+0x400d7d7d: dht_task at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:124
+0x40089fd9: vPortTaskWrapper at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:134
+[0m
+[0;33m--- 0x40084eea: esp_crosscore_isr at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/crosscore_int.c:73
+0x40083315: _xt_lowint1 at C:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/xtensa_vectors.S:1240
+0x400d7cf2: dht11_read at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:95 (discriminator 1)
+0x400d7d7d: dht_task at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:124
+0x40089fd9: vPortTaskWrapper at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:134
+[0m
+[0;33m--- 0x40084eea: esp_crosscore_isr at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/crosscore_int.c:73
+0x40083315: _xt_lowint1 at C:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/xtensa_vectors.S:1240
+0x400d7cf2: dht11_read at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:95 (discriminator 1)
+0x400d7d7d: dht_task at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:124
+0x40089fd9: vPortTaskWrapper at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:134
+[0m
+[0;33m--- 0x40084eea: esp_crosscore_isr at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/crosscore_int.c:73
+0x40083315: _xt_lowint1 at C:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/xtensa_vectors.S:1240
+0x400d7cf2: dht11_read at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:95 (discriminator 1)
+0x400d7d7d: dht_task at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:124
+0x40089fd9: vPortTaskWrapper at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:134
+[0m
+[0;33m--- 0x40084eea: esp_crosscore_isr at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/crosscore_int.c:73
+0x40083315: _xt_lowint1 at C:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/xtensa_vectors.S:1240
+0x400d7cf2: dht11_read at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:95 (discriminator 1)
+0x400d7d7d: dht_task at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:124
+0x40089fd9: vPortTaskWrapper at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:134
+[0m
+[0;33m--- 0x40084eea: esp_crosscore_isr at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/crosscore_int.c:73
+0x40083315: _xt_lowint1 at C:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/xtensa_vectors.S:1240
+0x400d7cf2: dht11_read at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:95 (discriminator 1)
+0x400d7d7d: dht_task at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:124
+0x40089fd9: vPortTaskWrapper at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:134
+[0m
+[0;33m--- 0x40084eea: esp_crosscore_isr at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/crosscore_int.c:73
+0x40083315: _xt_lowint1 at C:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/xtensa_vectors.S:1240
+0x400d7cf2: dht11_read at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:95 (discriminator 1)
+0x400d7d7d: dht_task at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:124
+0x40089fd9: vPortTaskWrapper at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:134
+[0m
+[0;33m--- 0x40084eea: esp_crosscore_isr at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/crosscore_int.c:73
+0x40083315: _xt_lowint1 at C:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/xtensa_vectors.S:1240
+0x400d7cf2: dht11_read at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:95 (discriminator 1)
+0x400d7d7d: dht_task at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:124
+0x40089fd9: vPortTaskWrapper at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:134
+[0m
+[0;33m--- 0x40084eea: esp_crosscore_isr at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/crosscore_int.c:73
+0x40083315: _xt_lowint1 at C:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/xtensa_vectors.S:1240
+0x400d7cf2: dht11_read at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:95 (discriminator 1)
+0x400d7d7d: dht_task at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:124
+0x40089fd9: vPortTaskWrapper at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:134
+[0m
+[0;33m--- 0x40084eea: esp_crosscore_isr at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/crosscore_int.c:73
+0x40083315: _xt_lowint1 at C:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/xtensa_vectors.S:1240
+0x400d7cf2: dht11_read at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:95 (discriminator 1)
+0x400d7d7d: dht_task at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:124
+0x40089fd9: vPortTaskWrapper at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:134
+[0m
+[0;33m--- 0x40084eea: esp_crosscore_isr at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/crosscore_int.c:73
+0x40083315: _xt_lowint1 at C:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/xtensa_vectors.S:1240
+0x400d7cf2: dht11_read at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature mon

@@ -1,0 +1,719 @@
+[0;33m--- Warning: GDB cannot open serial ports accessed as COMx[0m
+[0;33m--- Using \\.\COM6 instead...[0m
+[0;33m--- esp-idf-monitor 1.5.0 on \\.\COM6 115200[0m
+[0;33m--- Quit: Ctrl+] | Menu: Ctrl+T | Help: Ctrl+T followed by Ctrl+H[0m
+[0;33m--- 0x40080400: _init at ??:?
+[0m
+[0;33m--- 0x400dc78b: task_wdt_timeout_handling at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:434
+0x400dcb50: task_wdt_isr at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:507
+0x40083315: _xt_lowint1 at C:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/xtensa_vectors.S:1240
+0x400db6cd: gpio_get_level at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_gpio/src/gpio.c:245
+0x400d7f7c: dht_read_data at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:101 (discriminator 1)
+0x400d8087: app_main at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:172
+0x40169f23: main_task at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/app_startup.c:208
+0x40089fd9: vPortTaskWrapper at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:134
+[0m
+[0;33m--- 0x400dc78b: task_wdt_timeout_handling at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:434
+0x400dcb50: task_wdt_isr at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:507
+0x40083315: _xt_lowint1 at C:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/xtensa_vectors.S:1240
+0x400db6c5: gpio_set_level at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_gpio/src/gpio.c:241
+0x400d8087: app_main at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:172
+0x40169f23: main_task at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/app_startup.c:208
+0x40089fd9: vPortTaskWrapper at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:134
+[0m
+[0;33m--- 0x400dc78b: task_wdt_timeout_handling at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:434
+0x400dcb50: task_wdt_isr at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:507
+0x40083315: _xt_lowint1 at C:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/xtensa_vectors.S:1240
+0x400db6cd: gpio_get_level at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_gpio/src/gpio.c:245
+0x400d7f7c: dht_read_data at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:101 (discriminator 1)
+0x400d8087: app_main at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:172
+0x40169f23: main_task at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/app_startup.c:208
+0x40089fd9: vPortTaskWrapper at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:134
+[0m
+[0;33m--- 0x400dc78b: task_wdt_timeout_handling at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:434
+0x400dcb50: task_wdt_isr at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:507
+0x40083315: _xt_lowint1 at C:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/xtensa_vectors.S:1240
+0x400db6cd: gpio_get_level at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_gpio/src/gpio.c:245
+0x400d7f7c: dht_read_data at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:101 (discriminator 1)
+0x400d8087: app_main at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:172
+0x40169f23: main_task at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/app_startup.c:208
+0x40089fd9: vPortTaskWrapper at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:134
+[0m
+[0;33m--- 0x400dc78b: task_wdt_timeout_handling at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:434
+0x400dcb50: task_wdt_isr at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:507
+0x40083315: _xt_lowint1 at C:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/xtensa_vectors.S:1240
+0x400db6df: gpio_ll_get_level at C:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32/include/hal/gpio_ll.h:515
+ (inlined by) gpio_get_level at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_gpio/src/gpio.c:245
+0x400d7f7c: dht_read_data at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:101 (discriminator 1)
+0x400d8087: app_main at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:172
+0x40169f23: main_task at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/app_startup.c:208
+0x40089fd9: vPortTaskWrapper at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:134
+[0m
+[0;33m--- 0x400dc78b: task_wdt_timeout_handling at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:434
+0x400dcb50: task_wdt_isr at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:507
+0x40083315: _xt_lowint1 at C:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/xtensa_vectors.S:1240
+0x400db6d7: gpio_ll_get_level at C:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32/include/hal/gpio_ll.h:515
+ (inlined by) gpio_get_level at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_gpio/src/gpio.c:245
+0x400d7f7c: dht_read_data at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:101 (discriminator 1)
+0x400d8087: app_main at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:172
+0x40169f23: main_task at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/app_startup.c:208
+0x40089fd9: vPortTaskWrapper at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:134
+[0m
+[0;33m--- 0x400dc78b: task_wdt_timeout_handling at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:434
+0x400dcb50: task_wdt_isr at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:507
+0x40083315: _xt_lowint1 at C:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/xtensa_vectors.S:1240
+0x400db6df: gpio_ll_get_level at C:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32/include/hal/gpio_ll.h:515
+ (inlined by) gpio_get_level at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_gpio/src/gpio.c:245
+0x400d7f7c: dht_read_data at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:101 (discriminator 1)
+0x400d8087: app_main at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:172
+0x40169f23: main_task at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/app_startup.c:208
+0x40089fd9: vPortTaskWrapper at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:134
+[0m
+[0;33m--- 0x400dc78b: task_wdt_timeout_handling at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:434
+0x400dcb50: task_wdt_isr at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:507
+0x40083315: _xt_lowint1 at C:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/xtensa_vectors.S:1240
+0x400d7f77: dht_read_data at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:98
+0x400d8087: app_main at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:172
+0x40169f23: main_task at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/app_startup.c:208
+0x40089fd9: vPortTaskWrapper at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:134
+[0m
+[0;33m--- 0x400dc78b: task_wdt_timeout_handling at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:434
+0x400dcb50: task_wdt_isr at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:507
+0x40083315: _xt_lowint1 at C:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/xtensa_vectors.S:1240
+0x400db6d7: gpio_ll_get_level at C:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32/include/hal/gpio_ll.h:515
+ (inlined by) gpio_get_level at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_gpio/src/gpio.c:245
+0x400d7f7c: dht_read_data at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:101 (discriminator 1)
+0x400d8087: app_main at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:172
+0x40169f23: main_task at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/app_startup.c:208
+0x40089fd9: vPortTaskWrapper at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:134
+[0m
+[0;33m--- 0x400dc78b: task_wdt_timeout_handling at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:434
+0x400dcb50: task_wdt_isr at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:507
+0x40083315: _xt_lowint1 at C:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/xtensa_vectors.S:1240
+0x400db6df: gpio_ll_get_level at C:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32/include/hal/gpio_ll.h:515
+ (inlined by) gpio_get_level at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_gpio/src/gpio.c:245
+0x400d7f7c: dht_read_data at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:101 (discriminator 1)
+0x400d8087: app_main at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:172
+0x40169f23: main_task at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/app_startup.c:208
+0x40089fd9: vPortTaskWrapper at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:134
+[0m
+[0;33m--- 0x400dc78b: task_wdt_timeout_handling at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:434
+0x400dcb50: task_wdt_isr at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:507
+0x40083315: _xt_lowint1 at C:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/xtensa_vectors.S:1240
+0x400d7f7c: dht_read_data at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:101 (discriminator 1)
+0x400d8087: app_main at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:172
+0x40169f23: main_task at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/app_startup.c:208
+0x40089fd9: vPortTaskWrapper at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:134
+[0m
+[0;33m--- 0x400dc78b: task_wdt_timeout_handling at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:434
+0x400dcb50: task_wdt_isr at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:507
+0x40083315: _xt_lowint1 at C:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/xtensa_vectors.S:1240
+0x400db6d4: gpio_ll_get_level at C:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32/include/hal/gpio_ll.h:514
+ (inlined by) gpio_get_level at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_gpio/src/gpio.c:245
+0x400d7f7c: dht_read_data at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:101 (discriminator 1)
+0x400d8087: app_main at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:172
+0x40169f23: main_task at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/app_startup.c:208
+0x40089fd9: vPortTaskWrapper at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:134
+[0m
+[0;33m--- 0x400dc78b: task_wdt_timeout_handling at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:434
+0x400dcb50: task_wdt_isr at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:507
+0x40083315: _xt_lowint1 at C:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/xtensa_vectors.S:1240
+0x400db6cd: gpio_get_level at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_gpio/src/gpio.c:245
+0x400d7f7c: dht_read_data at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:101 (discriminator 1)
+0x400d8087: app_main at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:172
+0x40169f23: main_task at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/app_startup.c:208
+0x40089fd9: vPortTaskWrapper at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:134
+[0m
+[0;33m--- 0x400dc78b: task_wdt_timeout_handling at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:434
+0x400dcb50: task_wdt_isr at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:507
+0x40083315: _xt_lowint1 at C:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/xtensa_vectors.S:1240
+0x400d7f77: dht_read_data at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:98
+0x400d8087: app_main at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:172
+0x40169f23: main_task at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/app_startup.c:208
+0x40089fd9: vPortTaskWrapper at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:134
+[0m
+[0;33m--- 0x400dc78b: task_wdt_timeout_handling at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:434
+0x400dcb50: task_wdt_isr at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:507
+0x40083315: _xt_lowint1 at C:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/xtensa_vectors.S:1240
+0x400db6df: gpio_ll_get_level at C:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32/include/hal/gpio_ll.h:515
+ (inlined by) gpio_get_level at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_gpio/src/gpio.c:245
+0x400d7f7c: dht_read_data at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:101 (discriminator 1)
+0x400d8087: app_main at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:172
+0x40169f23: main_task at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/app_startup.c:208
+0x40089fd9: vPortTaskWrapper at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:134
+[0m
+[0;33m--- 0x400dc78b: task_wdt_timeout_handling at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:434
+0x400dcb50: task_wdt_isr at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:507
+0x40083315: _xt_lowint1 at C:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/xtensa_vectors.S:1240
+0x400db6cd: gpio_get_level at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_gpio/src/gpio.c:245
+0x400d7f7c: dht_read_data at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:101 (discriminator 1)
+0x400d8087: app_main at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:172
+0x40169f23: main_task at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/app_startup.c:208
+0x40089fd9: vPortTaskWrapper at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:134
+[0m
+[0;33m--- 0x400dc78b: task_wdt_timeout_handling at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:434
+0x400dcb50: task_wdt_isr at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:507
+0x40083315: _xt_lowint1 at C:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/xtensa_vectors.S:1240
+0x400db6d7: gpio_ll_get_level at C:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32/include/hal/gpio_ll.h:515
+ (inlined by) gpio_get_level at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_gpio/src/gpio.c:245
+0x400d7f7c: dht_read_data at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:101 (discriminator 1)
+0x400d8087: app_main at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:172
+0x40169f23: main_task at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/app_startup.c:208
+0x40089fd9: vPortTaskWrapper at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:134
+[0m
+[0;33m--- 0x400dc78b: task_wdt_timeout_handling at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:434
+0x400dcb50: task_wdt_isr at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:507
+0x40083315: _xt_lowint1 at C:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/xtensa_vectors.S:1240
+0x400db6df: gpio_ll_get_level at C:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32/include/hal/gpio_ll.h:515
+ (inlined by) gpio_get_level at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_gpio/src/gpio.c:245
+0x400d7f7c: dht_read_data at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:101 (discriminator 1)
+0x400d8087: app_main at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:172
+0x40169f23: main_task at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/app_startup.c:208
+0x40089fd9: vPortTaskWrapper at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:134
+[0m
+[0;33m--- 0x400dc78b: task_wdt_timeout_handling at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:434
+0x400dcb50: task_wdt_isr at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:507
+0x40083315: _xt_lowint1 at C:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/xtensa_vectors.S:1240
+0x400db6d4: gpio_ll_get_level at C:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32/include/hal/gpio_ll.h:514
+ (inlined by) gpio_get_level at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_gpio/src/gpio.c:245
+0x400d7f7c: dht_read_data at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:101 (discriminator 1)
+0x400d8087: app_main at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:172
+0x40169f23: main_task at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/app_startup.c:208
+0x40089fd9: vPortTaskWrapper at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:134
+[0m
+[0;33m--- 0x400dc78b: task_wdt_timeout_handling at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:434
+0x400dcb50: task_wdt_isr at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:507
+0x40083315: _xt_lowint1 at C:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/xtensa_vectors.S:1240
+0x400db6df: gpio_ll_get_level at C:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32/include/hal/gpio_ll.h:515
+ (inlined by) gpio_get_level at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_gpio/src/gpio.c:245
+0x400d7f7c: dht_read_data at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:101 (discriminator 1)
+0x400d8087: app_main at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:172
+0x40169f23: main_task at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/app_startup.c:208
+0x40089fd9: vPortTaskWrapper at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:134
+[0m
+[0;33m--- 0x400dc78b: task_wdt_timeout_handling at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:434
+0x400dcb50: task_wdt_isr at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:507
+0x40083315: _xt_lowint1 at C:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/xtensa_vectors.S:1240
+0x400db6df: gpio_ll_get_level at C:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32/include/hal/gpio_ll.h:515
+ (inlined by) gpio_get_level at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_gpio/src/gpio.c:245
+0x400d7f7c: dht_read_data at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:101 (discriminator 1)
+0x400d8087: app_main at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:172
+0x40169f23: main_task at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/app_startup.c:208
+0x40089fd9: vPortTaskWrapper at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:134
+[0m
+[0;33m--- 0x400dc78b: task_wdt_timeout_handling at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:434
+0x400dcb50: task_wdt_isr at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:507
+0x40083315: _xt_lowint1 at C:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/xtensa_vectors.S:1240
+0x400db6d7: gpio_ll_get_level at C:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32/include/hal/gpio_ll.h:515
+ (inlined by) gpio_get_level at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_gpio/src/gpio.c:245
+0x400d7f7c: dht_read_data at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:101 (discriminator 1)
+0x400d8087: app_main at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:172
+0x40169f23: main_task at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/app_startup.c:208
+0x40089fd9: vPortTaskWrapper at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:134
+[0m
+[0;33m--- 0x400dc78b: task_wdt_timeout_handling at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:434
+0x400dcb50: task_wdt_isr at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:507
+0x40083315: _xt_lowint1 at C:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/xtensa_vectors.S:1240
+0x400db6d4: gpio_ll_get_level at C:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32/include/hal/gpio_ll.h:514
+ (inlined by) gpio_get_level at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_gpio/src/gpio.c:245
+0x400d7f7c: dht_read_data at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:101 (discriminator 1)
+0x400d8087: app_main at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:172
+0x40169f23: main_task at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/app_startup.c:208
+0x40089fd9: vPortTaskWrapper at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:134
+[0m
+[0;33m--- 0x400dc78b: task_wdt_timeout_handling at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:434
+0x400dcb50: task_wdt_isr at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:507
+0x40083315: _xt_lowint1 at C:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/xtensa_vectors.S:1240
+0x400db701: gpio_ll_get_level at C:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32/include/hal/gpio_ll.h:517
+ (inlined by) gpio_get_level at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_gpio/src/gpio.c:245
+0x400d7f7c: dht_read_data at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:101 (discriminator 1)
+0x400d8087: app_main at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:172
+0x40169f23: main_task at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/app_startup.c:208
+0x40089fd9: vPortTaskWrapper at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:134
+[0m
+[0;33m--- 0x400dc78b: task_wdt_timeout_handling at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:434
+0x400dcb50: task_wdt_isr at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:507
+0x40083315: _xt_lowint1 at C:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/xtensa_vectors.S:1240
+0x400db6dc: gpio_ll_get_level at C:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32/include/hal/gpio_ll.h:515
+ (inlined by) gpio_get_level at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_gpio/src/gpio.c:245
+0x400d7f7c: dht_read_data at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:101 (discriminator 1)
+0x400d8087: app_main at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:172
+0x40169f23: main_task at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/app_startup.c:208
+0x40089fd9: vPortTaskWrapper at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:134
+[0m
+[0;33m--- 0x400dc78b: task_wdt_timeout_handling at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:434
+0x400dcb50: task_wdt_isr at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:507
+0x40083315: _xt_lowint1 at C:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/xtensa_vectors.S:1240
+0x400db6cd: gpio_get_level at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_gpio/src/gpio.c:245
+0x400d7f7c: dht_read_data at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:101 (discriminator 1)
+0x400d8087: app_main at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:172
+0x40169f23: main_task at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/app_startup.c:208
+0x40089fd9: vPortTaskWrapper at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:134
+[0m
+[0;33m--- 0x400dc78b: task_wdt_timeout_handling at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:434
+0x400dcb50: task_wdt_isr at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:507
+0x40083315: _xt_lowint1 at C:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/xtensa_vectors.S:1240
+0x400db6cd: gpio_get_level at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_gpio/src/gpio.c:245
+0x400d7f7c: dht_read_data at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:101 (discriminator 1)
+0x400d8087: app_main at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:172
+0x40169f23: main_task at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/app_startup.c:208
+0x40089fd9: vPortTaskWrapper at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:134
+[0m
+[0;33m--- 0x400dc78b: task_wdt_timeout_handling at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:434
+0x400dcb50: task_wdt_isr at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:507
+0x40083315: _xt_lowint1 at C:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/xtensa_vectors.S:1240
+0x400db6d4: gpio_ll_get_level at C:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32/include/hal/gpio_ll.h:514
+ (inlined by) gpio_get_level at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_gpio/src/gpio.c:245
+0x400d7f7c: dht_read_data at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:101 (discriminator 1)
+0x400d8087: app_main at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:172
+0x40169f23: main_task at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/app_startup.c:208
+0x40089fd9: vPortTaskWrapper at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:134
+[0m
+[0;33m--- 0x400dc78b: task_wdt_timeout_handling at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:434
+0x400dcb50: task_wdt_isr at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:507
+0x40083315: _xt_lowint1 at C:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/xtensa_vectors.S:1240
+0x400db6d4: gpio_ll_get_level at C:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32/include/hal/gpio_ll.h:514
+ (inlined by) gpio_get_level at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_gpio/src/gpio.c:245
+0x400d7f7c: dht_read_data at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:101 (discriminator 1)
+0x400d8087: app_main at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:172
+0x40169f23: main_task at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/app_startup.c:208
+0x40089fd9: vPortTaskWrapper at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:134
+[0m
+[0;33m--- 0x400dc78b: task_wdt_timeout_handling at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:434
+0x400dcb50: task_wdt_isr at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:507
+0x40083315: _xt_lowint1 at C:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/xtensa_vectors.S:1240
+0x400db6d4: gpio_ll_get_level at C:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32/include/hal/gpio_ll.h:514
+ (inlined by) gpio_get_level at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_gpio/src/gpio.c:245
+0x400d7f7c: dht_read_data at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:101 (discriminator 1)
+0x400d8087: app_main at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:172
+0x40169f23: main_task at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/app_startup.c:208
+0x40089fd9: vPortTaskWrapper at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:134
+[0m
+[0;33m--- 0x400dc78b: task_wdt_timeout_handling at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:434
+0x400dcb50: task_wdt_isr at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:507
+0x40083315: _xt_lowint1 at C:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/xtensa_vectors.S:1240
+0x400db6cb: gpio_get_level at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_gpio/src/gpio.c:245
+0x400d7f7c: dht_read_data at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:101 (discriminator 1)
+0x400d8087: app_main at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:172
+0x40169f23: main_task at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/app_startup.c:208
+0x40089fd9: vPortTaskWrapper at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:134
+[0m
+[0;33m--- 0x400dc78b: task_wdt_timeout_handling at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:434
+0x400dcb50: task_wdt_isr at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:507
+0x40083315: _xt_lowint1 at C:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/xtensa_vectors.S:1240
+0x400d7f7c: dht_read_data at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:101 (discriminator 1)
+0x400d8087: app_main at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:172
+0x40169f23: main_task at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/app_startup.c:208
+0x40089fd9: vPortTaskWrapper at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:134
+[0m
+[0;33m--- 0x400dc78b: task_wdt_timeout_handling at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:434
+0x400dcb50: task_wdt_isr at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:507
+0x40083315: _xt_lowint1 at C:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/xtensa_vectors.S:1240
+0x400d7f7c: dht_read_data at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:101 (discriminator 1)
+0x400d8087: app_main at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:172
+0x40169f23: main_task at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/app_startup.c:208
+0x40089fd9: vPortTaskWrapper at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:134
+[0m
+[0;33m--- 0x400dc78b: task_wdt_timeout_handling at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:434
+0x400dcb50: task_wdt_isr at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:507
+0x40083315: _xt_lowint1 at C:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/xtensa_vectors.S:1240
+0x400d7f7c: dht_read_data at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:101 (discriminator 1)
+0x400d8087: app_main at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:172
+0x40169f23: main_task at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/app_startup.c:208
+0x40089fd9: vPortTaskWrapper at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:134
+[0m
+[0;33m--- 0x400dc78b: task_wdt_timeout_handling at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:434
+0x400dcb50: task_wdt_isr at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:507
+0x40083315: _xt_lowint1 at C:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/xtensa_vectors.S:1240
+0x400d7f7c: dht_read_data at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:101 (discriminator 1)
+0x400d8087: app_main at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:172
+0x40169f23: main_task at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/app_startup.c:208
+0x40089fd9: vPortTaskWrapper at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:134
+[0m
+[0;33m--- 0x400dc78b: task_wdt_timeout_handling at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:434
+0x400dcb50: task_wdt_isr at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:507
+0x40083315: _xt_lowint1 at C:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/xtensa_vectors.S:1240
+0x400d7f7c: dht_read_data at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:101 (discriminator 1)
+0x400d8087: app_main at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:172
+0x40169f23: main_task at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/app_startup.c:208
+0x40089fd9: vPortTaskWrapper at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:134
+[0m
+[0;33m--- 0x400dc78b: task_wdt_timeout_handling at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:434
+0x400dcb50: task_wdt_isr at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:507
+0x40083315: _xt_lowint1 at C:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/xtensa_vectors.S:1240
+0x400db6df: gpio_ll_get_level at C:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32/include/hal/gpio_ll.h:515
+ (inlined by) gpio_get_level at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_gpio/src/gpio.c:245
+0x400d7f7c: dht_read_data at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:101 (discriminator 1)
+0x400d8087: app_main at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:172
+0x40169f23: main_task at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/app_startup.c:208
+0x40089fd9: vPortTaskWrapper at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:134
+[0m
+[0;33m--- 0x400dc78b: task_wdt_timeout_handling at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:434
+0x400dcb50: task_wdt_isr at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:507
+0x40083315: _xt_lowint1 at C:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/xtensa_vectors.S:1240
+0x400d7f7c: dht_read_data at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:101 (discriminator 1)
+0x400d8087: app_main at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:172
+0x40169f23: main_task at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/app_startup.c:208
+0x40089fd9: vPortTaskWrapper at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:134
+[0m
+[0;33m--- 0x400dc78b: task_wdt_timeout_handling at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:434
+0x400dcb50: task_wdt_isr at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:507
+0x40083315: _xt_lowint1 at C:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/xtensa_vectors.S:1240
+0x400d7f77: dht_read_data at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:98
+0x400d8087: app_main at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:172
+0x40169f23: main_task at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/app_startup.c:208
+0x40089fd9: vPortTaskWrapper at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:134
+[0m
+[0;33m--- 0x400dc78b: task_wdt_timeout_handling at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:434
+0x400dcb50: task_wdt_isr at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:507
+0x40083315: _xt_lowint1 at C:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/xtensa_vectors.S:1240
+0x400db6cd: gpio_get_level at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_gpio/src/gpio.c:245
+0x400d7f7c: dht_read_data at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:101 (discriminator 1)
+0x400d8087: app_main at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:172
+0x40169f23: main_task at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/app_startup.c:208
+0x40089fd9: vPortTaskWrapper at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:134
+[0m
+[0;33m--- 0x400dc78b: task_wdt_timeout_handling at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:434
+0x400dcb50: task_wdt_isr at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:507
+0x40083315: _xt_lowint1 at C:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/xtensa_vectors.S:1240
+0x400db6df: gpio_ll_get_level at C:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32/include/hal/gpio_ll.h:515
+ (inlined by) gpio_get_level at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_gpio/src/gpio.c:245
+0x400d7f7c: dht_read_data at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:101 (discriminator 1)
+0x400d8087: app_main at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:172
+0x40169f23: main_task at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/app_startup.c:208
+0x40089fd9: vPortTaskWrapper at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:134
+[0m
+[0;33m--- 0x400dc78b: task_wdt_timeout_handling at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:434
+0x400dcb50: task_wdt_isr at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:507
+0x40083315: _xt_lowint1 at C:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/xtensa_vectors.S:1240
+0x400d7f77: dht_read_data at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:98
+0x400d8087: app_main at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:172
+0x40169f23: main_task at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/app_startup.c:208
+0x40089fd9: vPortTaskWrapper at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:134
+[0m
+[0;33m--- 0x400dc78b: task_wdt_timeout_handling at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:434
+0x400dcb50: task_wdt_isr at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:507
+0x40083315: _xt_lowint1 at C:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/xtensa_vectors.S:1240
+0x400db6dc: gpio_ll_get_level at C:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32/include/hal/gpio_ll.h:515
+ (inlined by) gpio_get_level at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_gpio/src/gpio.c:245
+0x400d7f7c: dht_read_data at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:101 (discriminator 1)
+0x400d8087: app_main at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:172
+0x40169f23: main_task at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/app_startup.c:208
+0x40089fd9: vPortTaskWrapper at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:134
+[0m
+[0;33m--- 0x400dc78b: task_wdt_timeout_handling at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:434
+0x400dcb50: task_wdt_isr at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:507
+0x40083315: _xt_lowint1 at C:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/xtensa_vectors.S:1240
+0x400d7f7c: dht_read_data at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:101 (discriminator 1)
+0x400d8087: app_main at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:172
+0x40169f23: main_task at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/app_startup.c:208
+0x40089fd9: vPortTaskWrapper at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:134
+[0m
+[0;33m--- 0x400dc78b: task_wdt_timeout_handling at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:434
+0x400dcb50: task_wdt_isr at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:507
+0x40083315: _xt_lowint1 at C:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/xtensa_vectors.S:1240
+0x400d7f7c: dht_read_data at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:101 (discriminator 1)
+0x400d8087: app_main at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:172
+0x40169f23: main_task at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/app_startup.c:208
+0x40089fd9: vPortTaskWrapper at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:134
+[0m
+[0;33m--- 0x400dc78b: task_wdt_timeout_handling at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:434
+0x400dcb50: task_wdt_isr at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:507
+0x40083315: _xt_lowint1 at C:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/xtensa_vectors.S:1240
+0x400db6cd: gpio_get_level at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_gpio/src/gpio.c:245
+0x400d7f7c: dht_read_data at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:101 (discriminator 1)
+0x400d8087: app_main at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:172
+0x40169f23: main_task at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/app_startup.c:208
+0x40089fd9: vPortTaskWrapper at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:134
+[0m
+[0;33m--- 0x400dc78b: task_wdt_timeout_handling at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:434
+0x400dcb50: task_wdt_isr at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:507
+0x40083315: _xt_lowint1 at C:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/xtensa_vectors.S:1240
+0x400db6cd: gpio_get_level at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_gpio/src/gpio.c:245
+0x400d7f7c: dht_read_data at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:101 (discriminator 1)
+0x400d8087: app_main at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:172
+0x40169f23: main_task at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/app_startup.c:208
+0x40089fd9: vPortTaskWrapper at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:134
+[0m
+[0;33m--- 0x400dc78b: task_wdt_timeout_handling at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:434
+0x400dcb50: task_wdt_isr at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:507
+0x40083315: _xt_lowint1 at C:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/xtensa_vectors.S:1240
+0x400d7f7c: dht_read_data at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:101 (discriminator 1)
+0x400d8087: app_main at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:172
+0x40169f23: main_task at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/app_startup.c:208
+0x40089fd9: vPortTaskWrapper at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:134
+[0m
+[0;33m--- 0x400dc78b: task_wdt_timeout_handling at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:434
+0x400dcb50: task_wdt_isr at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:507
+0x40083315: _xt_lowint1 at C:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/xtensa_vectors.S:1240
+0x4000bfed: _xtos_set_intlevel in ROM
+0x4008a37b: vPortClearInterruptMaskFromISR at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:560
+ (inlined by) vPortExitCritical at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:505
+0x400899c7: xQueueGenericSend at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/queue.c:1056
+0x40089aba: xQueueGiveMutexRecursive at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/queue.c:789
+0x400850e9: mutex_unlock_wrapper at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_wifi/esp32/esp_adapter.c:258
+0x40103252: wifi_api_unlock at ??:?
+0x4011a47c: ieee80211_timer_process at ??:?
+0x40122d6f: pp_timer_process at ??:?
+0x401203f1: lmac_stop_hw_txq at ??:?
+0x40128c66: timer_process_alarm at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_timer/src/esp_timer.c:456
+0x40128cb5: timer_task at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_timer/src/esp_timer.c:482 (discriminator 1)
+0x40089fd9: vPortTaskWrapper at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:134
+[0m
+[0;33m--- 0x400dc78b: task_wdt_timeout_handling at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:434
+0x400dcb50: task_wdt_isr at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:507
+0x40083315: _xt_lowint1 at C:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/xtensa_vectors.S:1240
+0x400db6df: gpio_ll_get_level at C:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32/include/hal/gpio_ll.h:515
+ (inlined by) gpio_get_level at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_gpio/src/gpio.c:245
+0x400d7f7c: dht_read_data at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:101 (discriminator 1)
+0x400d8087: app_main at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:172
+0x40169f23: main_task at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/app_startup.c:208
+0x40089fd9: vPortTaskWrapper at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:134
+[0m
+[0;33m--- 0x400dc78b: task_wdt_timeout_handling at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:434
+0x400dcb50: task_wdt_isr at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:507
+0x40083315: _xt_lowint1 at C:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/xtensa_vectors.S:1240
+0x400d7f7c: dht_read_data at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:101 (discriminator 1)
+0x400d8087: app_main at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:172
+0x40169f23: main_task at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/app_startup.c:208
+0x40089fd9: vPortTaskWrapper at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:134
+[0m
+[0;33m--- 0x400dc78b: task_wdt_timeout_handling at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:434
+0x400dcb50: task_wdt_isr at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:507
+0x40083315: _xt_lowint1 at C:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/xtensa_vectors.S:1240
+0x400db6df: gpio_ll_get_level at C:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32/include/hal/gpio_ll.h:515
+ (inlined by) gpio_get_level at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_gpio/src/gpio.c:245
+0x400d7f7c: dht_read_data at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:101 (discriminator 1)
+0x400d8087: app_main at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:172
+0x40169f23: main_task at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/app_startup.c:208
+0x40089fd9: vPortTaskWrapper at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:134
+[0m
+[0;33m--- 0x400dc78b: task_wdt_timeout_handling at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:434
+0x400dcb50: task_wdt_isr at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:507
+0x40083315: _xt_lowint1 at C:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/xtensa_vectors.S:1240
+0x400db6d7: gpio_ll_get_level at C:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32/include/hal/gpio_ll.h:515
+ (inlined by) gpio_get_level at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_gpio/src/gpio.c:245
+0x400d7f7c: dht_read_data at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:101 (discriminator 1)
+0x400d8087: app_main at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:172
+0x40169f23: main_task at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/app_startup.c:208
+0x40089fd9: vPortTaskWrapper at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:134
+[0m
+[0;33m--- 0x400dc78b: task_wdt_timeout_handling at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:434
+0x400dcb50: task_wdt_isr at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:507
+0x40083315: _xt_lowint1 at C:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/xtensa_vectors.S:1240
+0x400d7f77: dht_read_data at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:98
+0x400d8087: app_main at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:172
+0x40169f23: main_task at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/app_startup.c:208
+0x40089fd9: vPortTaskWrapper at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:134
+[0m
+[0;33m--- 0x400dc78b: task_wdt_timeout_handling at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:434
+0x400dcb50: task_wdt_isr at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:507
+0x40083315: _xt_lowint1 at C:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/xtensa_vectors.S:1240
+0x400d7f7c: dht_read_data at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:101 (discriminator 1)
+0x400d8087: app_main at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:172
+0x40169f23: main_task at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/app_startup.c:208
+0x40089fd9: vPortTaskWrapper at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:134
+[0m
+[0;33m--- 0x400dc78b: task_wdt_timeout_handling at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:434
+0x400dcb50: task_wdt_isr at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:507
+0x40083315: _xt_lowint1 at C:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/xtensa_vectors.S:1240
+0x400d7f7c: dht_read_data at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:101 (discriminator 1)
+0x400d8087: app_main at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:172
+0x40169f23: main_task at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/app_startup.c:208
+0x40089fd9: vPortTaskWrapper at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:134
+[0m
+[0;33m--- 0x400dc78b: task_wdt_timeout_handling at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:434
+0x400dcb50: task_wdt_isr at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:507
+0x40083315: _xt_lowint1 at C:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/xtensa_vectors.S:1240
+0x400d7f7c: dht_read_data at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:101 (discriminator 1)
+0x400d8087: app_main at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:172
+0x40169f23: main_task at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/app_startup.c:208
+0x40089fd9: vPortTaskWrapper at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:134
+[0m
+[0;33m--- 0x400dc78b: task_wdt_timeout_handling at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:434
+0x400dcb50: task_wdt_isr at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:507
+0x40083315: _xt_lowint1 at C:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/xtensa_vectors.S:1240
+0x400d7f7c: dht_read_data at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:101 (discriminator 1)
+0x400d8087: app_main at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:172
+0x40169f23: main_task at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/app_startup.c:208
+0x40089fd9: vPortTaskWrapper at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:134
+[0m
+[0;33m--- 0x400dc78b: task_wdt_timeout_handling at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:434
+0x400dcb50: task_wdt_isr at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:507
+0x40083315: _xt_lowint1 at C:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/xtensa_vectors.S:1240
+0x400db6cd: gpio_get_level at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_gpio/src/gpio.c:245
+0x400d7f7c: dht_read_data at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:101 (discriminator 1)
+0x400d8087: app_main at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:172
+0x40169f23: main_task at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/app_startup.c:208
+0x40089fd9: vPortTaskWrapper at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:134
+[0m
+[0;33m--- 0x400dc78b: task_wdt_timeout_handling at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:434
+0x400dcb50: task_wdt_isr at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:507
+0x40083315: _xt_lowint1 at C:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/xtensa_vectors.S:1240
+0x400db701: gpio_ll_get_level at C:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32/include/hal/gpio_ll.h:517
+ (inlined by) gpio_get_level at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_gpio/src/gpio.c:245
+0x400d7f7c: dht_read_data at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:101 (discriminator 1)
+0x400d8087: app_main at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:172
+0x40169f23: main_task at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/app_startup.c:208
+0x40089fd9: vPortTaskWrapper at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:134
+[0m
+[0;33m--- 0x400dc78b: task_wdt_timeout_handling at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:434
+0x400dcb50: task_wdt_isr at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:507
+0x40083315: _xt_lowint1 at C:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/xtensa_vectors.S:1240
+0x400d7f7c: dht_read_data at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:101 (discriminator 1)
+0x400d8087: app_main at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:172
+0x40169f23: main_task at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/app_startup.c:208
+0x40089fd9: vPortTaskWrapper at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:134
+[0m
+[0;33m--- 0x400dc78b: task_wdt_timeout_handling at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:434
+0x400dcb50: task_wdt_isr at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:507
+0x40083315: _xt_lowint1 at C:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/xtensa_vectors.S:1240
+0x400d7f7c: dht_read_data at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:101 (discriminator 1)
+0x400d8087: app_main at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:172
+0x40169f23: main_task at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/app_startup.c:208
+0x40089fd9: vPortTaskWrapper at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:134
+[0m
+[0;33m--- 0x400dc78b: task_wdt_timeout_handling at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:434
+0x400dcb50: task_wdt_isr at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:507
+0x40083315: _xt_lowint1 at C:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/xtensa_vectors.S:1240
+0x400d7f7c: dht_read_data at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:101 (discriminator 1)
+0x400d8087: app_main at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:172
+0x40169f23: main_task at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/app_startup.c:208
+0x40089fd9: vPortTaskWrapper at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:134
+[0m
+[0;33m--- 0x400dc78b: task_wdt_timeout_handling at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:434
+0x400dcb50: task_wdt_isr at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:507
+0x40083315: _xt_lowint1 at C:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/xtensa_vectors.S:1240
+0x400d7f7c: dht_read_data at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:101 (discriminator 1)
+0x400d8087: app_main at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:172
+0x40169f23: main_task at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/app_startup.c:208
+0x40089fd9: vPortTaskWrapper at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:134
+[0m
+[0;33m--- 0x400dc78b: task_wdt_timeout_handling at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:434
+0x400dcb50: task_wdt_isr at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:507
+0x40083315: _xt_lowint1 at C:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/xtensa_vectors.S:1240
+0x400db6df: gpio_ll_get_level at C:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32/include/hal/gpio_ll.h:515
+ (inlined by) gpio_get_level at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_gpio/src/gpio.c:245
+0x400d7f7c: dht_read_data at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:101 (discriminator 1)
+0x400d8087: app_main at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:172
+0x40169f23: main_task at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/app_startup.c:208
+0x40089fd9: vPortTaskWrapper at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:134
+[0m
+[0;33m--- 0x400dc78b: task_wdt_timeout_handling at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:434
+0x400dcb50: task_wdt_isr at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:507
+0x40083315: _xt_lowint1 at C:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/xtensa_vectors.S:1240
+0x400db6cd: gpio_get_level at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_gpio/src/gpio.c:245
+0x400d7f7c: dht_read_data at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:101 (discriminator 1)
+0x400d8087: app_main at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:172
+0x40169f23: main_task at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/app_startup.c:208
+0x40089fd9: vPortTaskWrapper at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:134
+[0m
+[0;33m--- 0x400dc78b: task_wdt_timeout_handling at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:434
+0x400dcb50: task_wdt_isr at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:507
+0x40083315: _xt_lowint1 at C:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/xtensa_vectors.S:1240
+0x400db6df: gpio_ll_get_level at C:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32/include/hal/gpio_ll.h:515
+ (inlined by) gpio_get_level at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_gpio/src/gpio.c:245
+0x400d7f7c: dht_read_data at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:101 (discriminator 1)
+0x400d8087: app_main at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:172
+0x40169f23: main_task at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/app_startup.c:208
+0x40089fd9: vPortTaskWrapper at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:134
+[0m
+[0;33m--- 0x400dc78b: task_wdt_timeout_handling at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:434
+0x400dcb50: task_wdt_isr at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:507
+0x40083315: _xt_lowint1 at C:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/xtensa_vectors.S:1240
+0x400d7f7c: dht_read_data at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:101 (discriminator 1)
+0x400d8087: app_main at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:172
+0x40169f23: main_task at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/app_startup.c:208
+0x40089fd9: vPortTaskWrapper at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:134
+[0m
+[0;33m--- 0x400dc78b: task_wdt_timeout_handling at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:434
+0x400dcb50: task_wdt_isr at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:507
+0x40083315: _xt_lowint1 at C:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/xtensa_vectors.S:1240
+0x400db6cd: gpio_get_level at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_gpio/src/gpio.c:245
+0x400d7f7c: dht_read_data at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:101 (discriminator 1)
+0x400d8087: app_main at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:172
+0x40169f23: main_task at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/app_startup.c:208
+0x40089fd9: vPortTaskWrapper at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:134
+[0m
+[0;33m--- 0x400dc78b: task_wdt_timeout_handling at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:434
+0x400dcb50: task_wdt_isr at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:507
+0x40083315: _xt_lowint1 at C:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/xtensa_vectors.S:1240
+0x400db6cd: gpio_get_level at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_gpio/src/gpio.c:245
+0x400d7f7c: dht_read_data at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:101 (discriminator 1)
+0x400d8087: app_main at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:172
+0x40169f23: main_task at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/app_startup.c:208
+0x40089fd9: vPortTaskWrapper at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:134
+[0m
+[0;33m--- 0x400dc78b: task_wdt_timeout_handling at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:434
+0x400dcb50: task_wdt_isr at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:507
+0x40083315: _xt_lowint1 at C:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/xtensa_vectors.S:1240
+0x400d7f7c: dht_read_data at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:101 (discriminator 1)
+0x400d8087: app_main at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:172
+0x40169f23: main_task at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/app_startup.c:208
+0x40089fd9: vPortTaskWrapper at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:134
+[0m
+[0;33m--- 0x400dc78b: task_wdt_timeout_handling at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:434
+0x400dcb50: task_wdt_isr at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:507
+0x40083315: _xt_lowint1 at C:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/xtensa_vectors.S:1240
+0x400db6cd: gpio_get_level at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_gpio/src/gpio.c:245
+0x400d7f7c: dht_read_data at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:101 (discriminator 1)
+0x400d8087: app_main at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:172
+0x40169f23: main_task at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/app_startup.c:208
+0x40089fd9: vPortTaskWrapper at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:134
+[0m
+[0;33m--- 0x400dc78b: task_wdt_timeout_handling at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:434
+0x400dcb50: task_wdt_isr at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:507
+0x40083315: _xt_lowint1 at C:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/xtensa_vectors.S:1240
+0x400db6d7: gpio_ll_get_level at C:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32/include/hal/gpio_ll.h:515
+ (inlined by) gpio_get_level at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_gpio/src/gpio.c:245
+0x400d7f7c: dht_read_data at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:101 (discriminator 1)
+0x400d8087: app_main at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:172
+0x40169f23: main_task at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/app_startup.c:208
+0x40089fd9: vPortTaskWrapper at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:134
+[0m
+[0;33m--- 0x400dc78b: task_wdt_timeout_handling at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:434
+0x400dcb50: task_wdt_isr at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:507
+0x40083315: _xt_lowint1 at C:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/xtensa_vectors.S:1240
+0x400d7f7c: dht_read_data at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:101 (discriminator 1)
+0x400d8087: app_main at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:172
+0x40169f23: main_task at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/app_startup.c:208
+0x40089fd9: vPortTaskWrapper at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:134
+[0m
+[0;33m--- 0x400dc78b: task_wdt_timeout_handling at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:434
+0x400dcb50: task_wdt_isr at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:507
+0x40083315: _xt_lowint1 at C:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/xtensa_vectors.S:1240
+0x400d7f7c: dht_read_data at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:101 (discriminator 1)
+0x400d8087: app_main at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:172
+0x40169f23: main_task at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/app_startup.c:208
+0x40089fd9: vPortTaskWrapper at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:134
+[0m
+[0;33m--- 0x400dc78b: task_wdt_timeout_handling at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:434
+0x400dcb50: task_wdt_isr at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:507
+0x40083315: _xt_lowint1 at C:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/xtensa_vectors.S:1240
+0x400db6cd: gpio_get_level at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_gpio/src/gpio.c:245
+0x400d7f7c: dht_read_data at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:101 (discriminator 1)
+0x400d8087: app_main at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:172
+0x40169f23: main_task at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/app_startup.c:208
+0x40089fd9: vPortTaskWrapper at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:134
+[0m
+[0;33m--- 0x400dc78b: task_wdt_timeout_handling at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:434
+0x400dcb50: task_wdt_isr at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:507
+0x40083315: _xt_lowint1 at C:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/xtensa_vectors.S:1240
+0x400db6df: gpio_ll_get_level at C:/Espressif/frameworks/esp-idf-v5.3.1/components/hal/esp32/include/hal/gpio_ll.h:515
+ (inlined by) gpio_get_level at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_driver_gpio/src/gpio.c:245
+0x400d7f7c: dht_read_data at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:101 (discriminator 1)
+0x400d8087: app_main at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:172
+0x40169f23: main_task at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/app_startup.c:208
+0x40089fd9: vPortTaskWrapper at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:134
+[0m
+[0;33m--- 0x400dc78b: task_wdt_timeout_handling at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:434
+0x400dcb50: task_wdt_isr at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:507
+0x40083315: _xt_lowint1 at C:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/xtensa_vectors.S:1240
+0x400d7f77: dht_read_data at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:98
+0x400d8087: app_main at C:/Users/Ehsan/Documents/New folder/IOT based temp monitoring/iot based Temperature monitoring/main/hello_world_main.c:172
+0x40169f23: main_task at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/app_startup.c:208
+0x40089fd9: vPortTaskWrapper at C:/Espressif/frameworks/esp-idf-v5.3.1/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:134
+[0m
+[0;33m--- 0x400dc78b: task_wdt_timeout_handling at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:434
+0x400dcb50: task_wdt_isr at C:/Espressif/frameworks/esp-idf-v5.3.1/components/esp_system/task_wdt/task_wdt.c:507
+0x40083315: _xt_lowint1 at C:/Espressif/frameworks/esp-idf-v5.3.1/components/xtensa/xtensa_vec
